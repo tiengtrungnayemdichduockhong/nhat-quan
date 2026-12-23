@@ -45,7 +45,7 @@ const GRAM=[];{let c=0,g;for(const raw of fs.readFileSync(SRC+'nguphap.txt','utf
   let last=-1;const gap=Math.max(1,Math.floor(ls.length/(gs.length+1)));gs.forEach((g,j)=>{const want=Math.max(g.i,ci?Math.min(ls.length-1,j*gap):0);if(want>last&&want!==g.i){g.at=ls[want][0];g.i=want}last=g.i})});
  console.log('ngu phap',GRAM.length,GRAM.map(g=>g.at).join(' '))}
 const TER=[];for(const l of fs.readFileSync(SRC+'terms.txt','utf8').split('\n')){if(l.startsWith('#')){const p=l.split('|');TER.push({t:p[1],zh:p[2],w:[]})}else if(l){const[w,m,z,v]=l.split('|');const e=ent(w,m);e[4]=[z,v];TER.at(-1).w.push(e)}}
-const main={GRAM,COURSES,LESSONS:LES,PINYIN:require(SRC+'pin.cjs'),TERMS:TER,READINGS:require(SRC+'readings.cjs')};
+const main={EVAL:fs.readFileSync(SRC+'chamthu.txt','utf8').split('\n').filter(l=>/\|[DS](\||$)/.test(l)).map(l=>l.split('|')),GRAM,COURSES,LESSONS:LES,PINYIN:require(SRC+'pin.cjs'),TERMS:TER,READINGS:require(SRC+'readings.cjs')};
 const lex=new Set([...HM.keys(),...LES.flatMap(l=>l.w),...TER.flatMap(t=>t.w)].map(x=>Array.isArray(x)?x[0]:x));
 const big=[];for(const s in D){const n=[...s].length;if(HM.has(s)||n>5||!/^\p{Script=Han}+$/u.test(s))continue;const d=D[s].find(d=>!/^[A-Z]/.test(d.p)&&clean(d.m,40))||D[s].find(d=>clean(d.m,40));if(d)big.push([s,mark(s,d.p),hv(d.t,d.p),clean(d.m,40)])}
 const ch=new Set([...LES.flatMap(l=>l.w.map(w=>w[0])),...COURSES.filter(c=>c.n<4).flatMap(c=>c.units).flatMap(u=>u.items).flatMap(l=>(l.w||[]).map(w=>w[0])),...TER.flatMap(t=>t.w.map(w=>w[0])),...main.PINYIN.map(p=>p.face)].join(''));

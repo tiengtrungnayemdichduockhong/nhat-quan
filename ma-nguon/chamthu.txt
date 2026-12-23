@@ -1,0 +1,41 @@
+# Bộ câu thử cho AI chấm: đề tiếng Việt | câu mẫu | câu người học | D (đúng) hoặc S (sai) | các cách sửa chấp nhận được, cách nhau bằng /
+Tôi là người Việt Nam.|我是越南人。|我是越南人。|D
+Hôm qua tôi đã đi ngân hàng.|我昨天去了银行。|昨天我去银行了。|D
+Tôi không có tiền.|我没有钱。|我没钱。|D
+Cái này đắt hơn cái kia.|这个比那个贵。|那个没有这个贵。|D
+Bạn bao nhiêu tuổi?|你今年多大？|你多大了？|D
+Tôi học tiếng Trung ở nhà.|我在家里学习汉语。|我在家学中文。|D
+Tôi muốn uống một cốc cà phê.|我想喝一杯咖啡。|我想喝杯咖啡。|D
+Vì trời mưa nên tôi không đi.|因为下雨，所以我没去。|下雨了，所以我没去。|D
+Sách của anh ấy ở trên bàn.|他的书在桌子上。|他的书在桌上。|D
+Tôi nói tiếng Trung không tốt lắm.|我说汉语说得不太好。|我汉语说得不太好。|D
+Giá nhà năm nay tăng 5%.|今年房价上涨了百分之五。|房价今年涨了百分之五。|D
+Tôi đã đọc xong quyển sách đó.|我看完那本书了。|那本书我看完了。|D
+Nếu ngày mai mưa thì chúng tôi không đi nữa.|如果明天下雨，我们就不去了。|要是明天下雨，我们就不去了。|D
+Ngân hàng trung ương quyết định không tăng lãi suất.|中央银行决定不提高利率。|央行决定不加息。|D
+Anh ấy vừa nghe nhạc vừa làm bài tập.|他一边听音乐，一边做作业。|他一边听音乐一边写作业。|D
+Xin hãy đóng cửa lại.|请关门。|请把门关上。|D
+Tôi chưa từng đến Bắc Kinh.|我没有去过北京。|我没去过北京。|D
+Kinh tế ngày càng tốt.|经济一天比一天好。|经济越来越好。|D
+Đồ của cửa hàng này vừa rẻ vừa tốt.|这家商店的东西又便宜又好。|这家店的东西又好又便宜。|D
+Lạm phát khiến cuộc sống khó khăn hơn.|通货膨胀让生活更困难。|通货膨胀使生活变得更加困难。|D
+Tôi học ở nhà.|我在家学习。|我学习在家。|S|我在家学习/我在家里学习
+Tôi có ba quyển sách.|我有三本书。|我有三个书。|S|我有三本书
+Cái này đắt hơn cái kia.|这个比那个贵。|这个比那个很贵。|S|这个比那个贵/这个比那个贵得多/这个比那个更贵/这个比那个贵很多
+Hôm qua tôi không đến trường.|昨天我没去学校。|昨天我不去学校。|S|昨天我没去学校/昨天我没有去学校
+Chúng tôi có hai người.|我们有两个人。|我们有二个人。|S|我们有两个人
+Đây là sách của tôi.|这是我的书。|这是书的我。|S|这是我的书
+Tôi cũng là học sinh.|我也是学生。|也我是学生。|S|我也是学生
+Anh ấy là giáo viên phải không?|他是老师吗？|他是不是老师吗？|S|他是不是老师/他是老师吗
+Tôi muốn kết hôn với cô ấy.|我想和她结婚。|我想结婚她。|S|我想和她结婚/我想跟她结婚/我想与她结婚
+Tôi làm việc ở ngân hàng ba năm rồi.|我在银行工作三年了。|我三年在银行工作了。|S|我在银行工作三年了/我在银行工作了三年/我在银行工作了三年了/我在银行工作已经三年了
+Tôi ăn cơm xong rồi.|我吃完饭了。|我吃饭完了。|S|我吃完饭了/我饭吃完了
+Hãy đặt sách lên bàn.|请把书放在桌子上。|请把书放桌子在上。|S|请把书放在桌子上/请把书放在桌上/请把书放到桌子上/请把书放桌子上
+Nếu rẻ thì tôi mua.|如果便宜，我就买。|如果便宜，就我买。|S|如果便宜我就买
+Anh ấy chạy rất nhanh.|他跑得很快。|他跑很快。|S|他跑得很快
+Ba học sinh đã đến.|三个学生来了。|三个学生们来了。|S|三个学生来了
+Giá tăng 3%.|价格涨了百分之三。|价格涨了三百分之。|S|价格涨了百分之三/价格上涨了百分之三
+Mỗi ngày tôi dậy lúc sáu giờ.|我每天六点起床。|我起床六点每天。|S|我每天六点起床/每天我六点起床
+Tôi thích quyển sách mua hôm qua.|我喜欢昨天买的书。|我喜欢昨天买书。|S|我喜欢昨天买的书/我喜欢昨天买的那本书/我喜欢我昨天买的书
+Tôi không biết bơi.|我不会游泳。|我不知道游泳。|S|我不会游泳
+Quyển sách này bị anh ấy lấy đi rồi.|这本书被他拿走了。|这本书他被拿走了。|S|这本书被他拿走了

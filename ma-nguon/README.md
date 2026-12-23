@@ -30,6 +30,7 @@ Muốn có một file duy nhất mở được khi không có mạng: `MOTFILE=a
 | `khoa/1.txt` … `khoa/6.txt` | Khóa HSK 1–2, 3, 4, 5, 6, 7–9; tên khóa ở `khoa/khoa.json` |
 | `nguphap.txt` | 56 điểm ngữ pháp và bài viết câu |
 | `viet.txt` | Bài viết đoạn cho HSK 1–4 |
+| `chamthu.txt` | 40 câu có đáp án để đo AI chấm bài |
 | `terms.txt`, `readings.cjs` | Thuật ngữ kinh tế, kho bài đọc |
 | `fix.txt`, `notes.txt` | Sửa nghĩa từ điển, ghi chú Hán Việt |
 | `app.js`, `look.js`, `app.css` | Chương trình, hình vẽ, giao diện |
@@ -65,6 +66,10 @@ B: 你好！|Xin chào!
 Mỗi bài từ vựng nên có 8 đến 25 từ và ít nhất 2 câu dùng chính các từ đó. Trong bài viết `@v`: `!đề|中文|tiếng Việt`, `!ý|yêu cầu`, `!mẫu|中文|tiếng Việt`, sau đó là các câu của bài mẫu. Phần ôn cuối chặng được tạo tự động.
 
 Định dạng `nguphap.txt`: `e|` giải thích, `x|sai|đúng|vì sao`, `s|` câu mẫu, `f|` điền chỗ trống, `t|` dịch câu, `o|` tự đặt câu.
+
+## AI chấm bài
+
+Tiêu chí chấm nằm ở `RULE` trong `app.js`. App không train mô hình; app gửi đề, câu mẫu, điểm ngữ pháp, cấp độ, rồi tự soát kết quả: lỗi không trích đúng chữ trong bài thì bỏ, câu AI không chắc thì hỏi lại lần hai. Trang "Đo AI chấm bài" chạy bộ `chamthu.txt`. Mỗi lần sửa `RULE` nên đo lại trước và sau.
 
 ## Nội dung đã kiểm và chưa kiểm
 
