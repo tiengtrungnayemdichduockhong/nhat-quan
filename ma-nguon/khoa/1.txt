@@ -1,0 +1,398 @@
+## Gia đình và người quen|家人和朋友
+# Người trong nhà|Kể về gia đình
+g|有 để kể nhà có ai|Nhà có mấy người hỏi là 你家有几口人？ Chữ 口 là lượng từ cho số người trong nhà, gần như "khẩu" trong "nhân khẩu".
+w|爸爸=bố;妈妈=mẹ;哥哥=anh trai;姐姐=chị gái;弟弟=em trai;妹妹=em gái;家人=người nhà;口=lượng từ cho người trong nhà; miệng;爱=yêu
+我家有五口人。|Nhà tôi có năm người.
+我爸爸妈妈都工作。|Bố mẹ tôi đều đi làm.
+哥哥和姐姐是老师。|Anh trai và chị gái là giáo viên.
+我有一个弟弟，没有妹妹。|Tôi có một em trai, không có em gái.
+我爱我的家人。|Tôi yêu người nhà của tôi.
+# Con cái, vợ chồng, người yêu|Giới thiệu người thân
+g|的 có thể bỏ|Với người thân, thường bỏ 的: 我妈妈, 我朋友. Với đồ vật thì giữ: 我的书.
+w|孩子=con; trẻ con;儿子=con trai;女儿=con gái;男=nam;女=nữ;男朋友=bạn trai;女朋友=bạn gái;岁=tuổi;小朋友[xiǎo péng you]=bạn nhỏ, trẻ em;今年=năm nay
+他们有两个孩子，一个儿子，一个女儿。|Họ có hai con, một trai một gái.
+女儿今年六岁。|Con gái năm nay sáu tuổi.
+那个男学生是她的男朋友。|Cậu sinh viên kia là bạn trai của cô ấy.
+他没有女朋友。|Anh ấy không có bạn gái.
+小朋友，你几岁？|Bạn nhỏ ơi, cháu mấy tuổi?
+# Gọi người lịch sự|Ông, bà, ngài
+g|您 và 你|您 là "ngài, ông, bà", dùng với người lớn tuổi, khách hàng, người lạ cần lịch sự. Bạn bè thì dùng 你. Thêm 们 vào sau đại từ chỉ người để thành số nhiều.
+w|您=ngài, ông, bà (lịch sự);先生=ông, ngài; chồng;女士=bà, cô (lịch sự);你们=các bạn;他们=họ, các anh ấy;她们=các cô ấy;们=hậu tố số nhiều cho người;请=mời, xin;请问=xin hỏi;大家=mọi người
+先生，请坐。|Thưa ông, mời ngồi.
+请问，您是王女士吗？|Xin hỏi, bà là bà Vương phải không?
+你们是学生，他们是老师。|Các bạn là sinh viên, họ là giáo viên.
+她们都是我的朋友。|Các cô ấy đều là bạn tôi.
+大家好！|Chào mọi người!
+# Xin lỗi, không sao|Lời nói hằng ngày
+g|吧 làm câu mềm đi|Thêm 吧 cuối câu để rủ hoặc đề nghị nhẹ nhàng: 我们走吧 là "mình đi thôi". 呢 dùng để hỏi ngược lại: 我很好，你呢？
+w|对不起=xin lỗi;没关系=không sao;不客气=không có gì;对=đúng;好=tốt; được;吧=trợ từ rủ rê, đoán;呢=trợ từ: còn ... thì sao?;真=thật, thật là;高兴=vui mừng;认识=quen biết
+对不起，我不会说中文。|Xin lỗi, tôi không biết nói tiếng Trung.
+没关系，我说慢一点儿吧。|Không sao, tôi nói chậm một chút nhé.
+认识你真高兴！|Quen bạn thật vui!
+我很好，你呢？|Tôi khỏe, còn bạn?
+对，这是我的书。|Đúng, đây là sách của tôi.
+# Bạn học và bạn bè|Nói về người quen
+g|正在 cho việc đang làm|正在 đặt trước động từ: 他正在说话 là "anh ấy đang nói chuyện". Có thể thêm 呢 ở cuối câu.
+w|同学=bạn học;大学生=sinh viên đại học;中学生=học sinh trung học;小学生=học sinh tiểu học;正在=đang;说话=nói chuyện;知道=biết;问=hỏi;漂亮=đẹp;非常=rất, vô cùng
+我姐姐是大学生，弟弟是中学生。|Chị tôi là sinh viên, em trai là học sinh trung học.
+她正在和同学说话。|Cô ấy đang nói chuyện với bạn học.
+你问老师，他知道。|Bạn hỏi thầy đi, thầy biết.
+这个小学生非常漂亮。|Em học sinh tiểu học này rất xinh.
+我不知道他是谁。|Tôi không biết anh ấy là ai.
+@d Gặp nhau lần đầu
+A:你好！请问，你是大学生吗？|Chào bạn! Cho hỏi, bạn là sinh viên à?
+B:对，我是大学生。你呢？|Đúng, tôi là sinh viên. Còn bạn?
+A:我已经工作了，在银行上班。|Tôi đi làm rồi, làm ở ngân hàng.
+B:你家有几口人？|Nhà bạn có mấy người?
+A:四口人，爸爸、妈妈、姐姐和我。|Bốn người, bố, mẹ, chị gái và tôi.
+B:认识你真高兴！|Quen bạn thật vui!
+?谁在银行上班？|*A|B|姐姐
+?A家有几口人？|三口|*四口|五口
+## Thời gian trong ngày|一天的时间
+# Sáng, trưa, chiều, tối|Các buổi trong ngày
+g|Thời gian đứng trước động từ|Tiếng Trung nói "tôi buổi sáng đi học", không nói "tôi đi học buổi sáng": 我早上去学校.
+w|早上=buổi sáng sớm;上午=buổi sáng;中午=buổi trưa;下午=buổi chiều;晚上=buổi tối;白天=ban ngày;早=sớm;晚=muộn;起床=thức dậy;睡觉=ngủ
+我早上六点起床。|Tôi dậy lúc sáu giờ sáng.
+他白天工作，晚上学习。|Ban ngày anh ấy làm việc, buổi tối học.
+上午很忙，下午不忙。|Buổi sáng rất bận, buổi chiều không bận.
+现在太晚了，睡觉吧。|Giờ muộn quá rồi, đi ngủ thôi.
+你起床很早。|Bạn dậy rất sớm.
+# Bao lâu?|Phút, giờ, ngày, năm
+g|Thời điểm và khoảng thời gian|两点 là "hai giờ" trên đồng hồ. 两个小时 là "hai tiếng" kéo dài. Khoảng thời gian đứng sau động từ: 学两个小时.
+w|分=phút; xu;分钟=phút (khoảng thời gian);小时=giờ, tiếng;半=nửa, rưỡi;天=ngày; trời;年=năm;日=ngày (trong lịch);零=số không;时候=lúc, khi;一半=một nửa
+现在八点半。|Bây giờ là tám giờ rưỡi.
+我每天学一个小时，不是十分钟。|Mỗi ngày tôi học một tiếng, không phải mười phút.
+你什么时候去中国？|Khi nào bạn đi Trung Quốc?
+我在这儿工作两年零三个月了。|Tôi làm việc ở đây được hai năm ba tháng rồi.
+今天是十二月二十三日。|Hôm nay là ngày 23 tháng 12.
+# Trước, sau, sang năm|Nói mốc thời gian
+g|以 trước, sau với 前 và 后|前 là trước, 后 là sau: 三天前 (ba ngày trước), 三天后 (ba ngày sau). Mốc đứng trước, 前 hoặc 后 đứng sau, ngược với tiếng Việt.
+w|前=trước;后=sau;明年=sang năm;星期天=chủ nhật;星期日=chủ nhật (văn viết);再=lại, nữa (việc chưa xảy ra);还=còn, vẫn;只=chỉ;第=thứ (số thứ tự);下=dưới; tiếp theo
+三天前我见了他。|Ba ngày trước tôi gặp anh ấy.
+我明年再去中国。|Sang năm tôi lại đi Trung Quốc.
+星期天我只想睡觉。|Chủ nhật tôi chỉ muốn ngủ.
+下个月是第一个月。|Tháng sau là tháng đầu tiên.
+他还没来。|Anh ấy vẫn chưa đến.
+# Một ngày đi học|Lịch học
+g|上 và 下 theo giờ giấc|上课 là vào học, 下课 là tan học. Tương tự 上班 và 下班 cho đi làm. Vế thời gian thêm 的时候: 上课的时候 là "lúc đang học".
+w|上学=đi học;上课=vào học, lên lớp;下课=tan học;下班=tan làm;课=bài học, tiết học;小学=trường tiểu học;中学=trường trung học;大学=trường đại học;休息=nghỉ ngơi;读书=đọc sách, đi học
+弟弟七点半上学，十一点下课。|Em trai bảy rưỡi đi học, mười một giờ tan.
+上课的时候不要说话。|Trong giờ học đừng nói chuyện.
+妈妈五点下班。|Mẹ tan làm lúc năm giờ.
+今天有四节课，没有时间休息。|Hôm nay có bốn tiết, không có thời gian nghỉ.
+她在大学读书。|Cô ấy học đại học.
+@n Một ngày của tôi
+我是大学生。|Tôi là sinh viên.
+我每天早上六点半起床。|Hằng ngày tôi dậy lúc sáu giờ rưỡi sáng.
+八点上课，十一点半下课。|Tám giờ vào học, mười một giờ rưỡi tan học.
+下午我去书店工作三个小时。|Buổi chiều tôi đi làm ở hiệu sách ba tiếng.
+晚上我学习中文，十一点睡觉。|Buổi tối tôi học tiếng Trung, mười một giờ đi ngủ.
+星期天我不上课，在家休息。|Chủ nhật tôi không đi học, ở nhà nghỉ.
+?他几点起床？|六点|*六点半|八点
+?他下午做什么？|上课|睡觉|*工作
+?星期天他在哪儿？|*在家|在书店|在学校
+## Ăn và uống|吃和喝
+# Ba bữa một ngày|Ăn sáng, trưa, tối
+g|了 cho việc đã xong|了 sau động từ báo việc đã làm xong: 我吃了早饭. Phủ định dùng 没 và bỏ 了: 我没吃早饭.
+w|吃=ăn;喝=uống;饭=cơm; bữa ăn;早饭=bữa sáng;午饭=bữa trưa;晚饭=bữa tối;做饭=nấu cơm;好吃=ngon;菜=món ăn; rau;饭店=nhà hàng; khách sạn
+你吃早饭了吗？|Bạn ăn sáng chưa?
+爸爸正在做饭。|Bố đang nấu cơm.
+我们去饭店吃晚饭吧。|Mình đi nhà hàng ăn tối đi.
+这个菜真好吃。|Món này ngon thật.
+午饭我喝了一杯茶。|Bữa trưa tôi uống một cốc trà.
+# Đồ ăn thường gặp|Bánh, mì, sủi cảo
+g|Lượng từ 个 dùng được nhiều nơi|Chưa nhớ lượng từ riêng thì dùng 个: 一个面包, 两个鸡蛋. Người nghe vẫn hiểu.
+w|米饭=cơm trắng;面条儿=mì sợi;面包=bánh mì;包子=bánh bao;饺子=sủi cảo;鸡蛋=trứng gà;牛奶=sữa bò;水果=hoa quả;苹果=táo;一些=một ít, một vài
+我早上吃一个鸡蛋，喝一杯牛奶。|Buổi sáng tôi ăn một quả trứng, uống một cốc sữa.
+你想吃米饭还是面条儿？|Bạn muốn ăn cơm hay mì?
+妈妈买了一些水果，有苹果。|Mẹ mua một ít hoa quả, có táo.
+中国人喜欢吃饺子和包子。|Người Trung Quốc thích ăn sủi cảo và bánh bao.
+这个面包多少钱？|Cái bánh mì này bao nhiêu tiền?
+# Gọi món|Nói mình muốn gì
+g|可以 để xin phép|可以 là "có thể, được phép": 我可以坐这儿吗？ là "tôi ngồi đây được không?".
+w|可以=có thể, được phép;怎么样=thế nào;给=cho; đưa cho;元=đồng (tiền Trung Quốc);杯子=cái cốc;找=tìm; trả lại tiền thừa;一点=một chút;新=mới;店=cửa hàng;超市=siêu thị
+这个菜怎么样？|Món này thế nào?
+请给我一个杯子。|Xin đưa tôi một cái cốc.
+我可以看一点新书吗？|Tôi có thể xem một ít sách mới không?
+一共三十元，找你七十元。|Tổng cộng 30 đồng, thối lại bạn 70 đồng.
+那个超市是新店。|Siêu thị kia là cửa hàng mới.
+@d Ở nhà hàng
+A:您好，您想吃什么？|Chào ông, ông muốn ăn gì?
+B:你们的饺子怎么样？|Sủi cảo ở đây thế nào?
+A:非常好吃，一份二十元。|Rất ngon, một phần 20 đồng.
+B:我要一份饺子和一杯茶。|Tôi lấy một phần sủi cảo và một cốc trà.
+A:还要别的吗？|Còn cần gì khác không?
+B:不要了，谢谢。|Không cần nữa, cảm ơn.
+?饺子多少钱？|十元|*二十元|三十元
+?B喝什么？|咖啡|牛奶|*茶
+## Nhà ở và đồ vật|家和东西
+# Trong phòng có gì|Đồ đạc, vị trí
+g|里 đứng sau danh từ|"Trong phòng" là 房间里, "trên bàn" là 桌子上. Từ chỉ vị trí đứng sau danh từ, ngược với tiếng Việt.
+w|房间=căn phòng;里=trong;桌子=cái bàn;椅子=cái ghế;电脑=máy tính;电视=ti vi;手机=điện thoại di động;件=lượng từ cho quần áo, sự việc;衣服=quần áo;住=ở, sống
+我的房间里有一张桌子和两把椅子。|Trong phòng tôi có một cái bàn và hai cái ghế.
+手机在桌子上。|Điện thoại ở trên bàn.
+你住在哪儿？|Bạn sống ở đâu?
+这件衣服很便宜。|Bộ quần áo này rẻ.
+他在看电视，没看电脑。|Anh ấy đang xem ti vi, không xem máy tính.
+# Đây, đó, đâu|Chỉ chỗ
+g|这儿 và 这里 như nhau|Miền Bắc Trung Quốc hay nói 这儿, 那儿, 哪儿. 这里, 那里, 哪里 dùng ở mọi nơi và trong văn viết.
+w|这里=ở đây;那里[nà li]=ở kia;哪里[nǎ li]=ở đâu;这儿=đây;这边=bên này;那边=bên kia;外边=bên ngoài;边=bên, cạnh;外=ngoài;它=nó (vật, con vật)
+请问，医院在哪里？|Xin hỏi, bệnh viện ở đâu?
+在那边，书店的外边。|Ở bên kia, phía ngoài hiệu sách.
+这里没有水，那里有。|Ở đây không có nước, ở kia có.
+请坐这边。|Mời ngồi bên này.
+它在这儿。|Nó ở đây.
+# Chó và mèo|Những con, những cái
+g|些 cho số nhiều|这些, 那些, 哪些 là "những ... này, kia, nào". Danh từ tiếng Trung không đổi hình khi nhiều.
+w|猫=con mèo;狗=con chó;它们=chúng nó;这些=những ... này;那些=những ... kia;哪些=những ... nào;些=vài, những;哪=nào;有的=có cái, có người;有些=có một số
+这些狗和猫都是她的。|Những con chó và mèo này đều là của cô ấy.
+它们在外边玩。|Chúng nó chơi ở bên ngoài.
+你喜欢哪些书？|Bạn thích những cuốn sách nào?
+有的人喜欢猫，有的人喜欢狗。|Có người thích mèo, có người thích chó.
+你是哪国人？|Bạn là người nước nào?
+# Gọi điện thoại|A lô, xin chào
+g|喂 đổi thanh khi nghe máy|Khi nghe điện thoại, 喂 thường đọc wéi (thanh 2) cho mềm. Từ điển ghi wèi.
+w|喂=a lô;电话=điện thoại;打电话=gọi điện thoại;听=nghe;听见=nghe thấy;见=gặp; thấy;看见=nhìn thấy;事=việc;回=về, quay lại;不要=đừng; không cần
+喂，你听见我说话吗？|A lô, bạn nghe thấy tôi nói không?
+我晚上给你打电话。|Tối tôi gọi điện cho bạn.
+你有什么事？|Bạn có việc gì?
+我看见他回家了。|Tôi thấy anh ấy về nhà rồi.
+不要在这里打电话。|Đừng gọi điện ở đây.
+@n Phòng của em gái
+这是我妹妹的房间。|Đây là phòng của em gái tôi.
+房间里有一张桌子，桌子上有一个新电脑。|Trong phòng có một cái bàn, trên bàn có một máy tính mới.
+椅子上有一些衣服。|Trên ghế có mấy bộ quần áo.
+她的猫在椅子上睡觉。|Con mèo của em ấy ngủ trên ghế.
+妹妹不在，她去超市买水果了。|Em gái không có ở đây, em đi siêu thị mua hoa quả rồi.
+?电脑在哪儿？|*在桌子上|在椅子上|在超市
+?谁在睡觉？|妹妹|*猫|我
+?妹妹去买什么？|衣服|电脑|*水果
+## Sức khỏe, thời tiết, giải trí|身体、天气和爱好
+# Trời hôm nay|Mưa, tuyết, nóng, lạnh
+g|Trời mưa là "xuống mưa"|下雨 nghĩa đen là "xuống mưa", 下雪 là "xuống tuyết". Không cần chủ ngữ.
+w|天气=thời tiết;热=nóng;冷=lạnh;雨=mưa;下雨=trời mưa;雪=tuyết;有点儿=hơi, có chút (không hài lòng);穿=mặc;好看=đẹp;国=nước
+今天天气怎么样？|Hôm nay thời tiết thế nào?
+外边下雨了，有点儿冷。|Bên ngoài mưa rồi, hơi lạnh.
+越南很热，没有雪。|Việt Nam nóng, không có tuyết.
+天气冷，请多穿衣服。|Trời lạnh, mặc nhiều áo vào nhé.
+这件衣服真好看。|Bộ này đẹp thật.
+# Đi khám bệnh|Ốm và bác sĩ
+g|病 và 生病|病 là danh từ "bệnh", 生病 là động từ "bị ốm". 看病 là "đi khám", dù ai khám cho ai.
+w|病=bệnh;生病=bị ốm;医生=bác sĩ;医院=bệnh viện;看病=khám bệnh;睡=ngủ;妈=mẹ;开=mở; lái;开车=lái xe;出租车=xe taxi
+他生病了，没去上班。|Anh ấy ốm, không đi làm.
+我开车去医院看病。|Tôi lái xe đến bệnh viện khám.
+医生问我睡几个小时。|Bác sĩ hỏi tôi ngủ mấy tiếng.
+我们坐出租车吧。|Mình đi taxi đi.
+这个病不大。|Bệnh này không nặng.
+# Phim, nhạc, đi chơi|Lúc rảnh
+g|好 cộng động từ|好听 là "hay" (dễ nghe), 好看 là "đẹp, hay" (dễ nhìn), 好吃 là "ngon", 好玩儿 là "vui".
+w|电影=phim;电影院=rạp chiếu phim;歌=bài hát;唱=hát;好听=hay (nghe);玩=chơi;好玩儿=vui, thú vị;火车=tàu hỏa;书店=hiệu sách;汉语=tiếng Hán;汉字=chữ Hán
+我们去电影院看电影。|Chúng tôi đi rạp xem phim.
+她唱的歌很好听。|Bài cô ấy hát rất hay.
+坐火车去玩真好玩儿。|Đi chơi bằng tàu hỏa thật vui.
+书店里有汉语书。|Trong hiệu sách có sách tiếng Hán.
+汉字很好看。|Chữ Hán rất đẹp.
+@d Cuối tuần làm gì?
+A:星期天天气很好，我们去玩吧。|Chủ nhật thời tiết đẹp, mình đi chơi đi.
+B:好！去哪里？|Được! Đi đâu?
+A:去看电影怎么样？|Đi xem phim thì sao?
+B:我有点儿累，想在家听歌。|Tôi hơi mệt, muốn ở nhà nghe nhạc.
+A:那你来我家吧，我做饭。|Vậy bạn đến nhà tôi đi, tôi nấu cơm.
+B:太好了！我买水果。|Hay quá! Tôi mua hoa quả.
+?他们星期天去哪儿？|电影院|*A的家|书店
+?谁买水果？|A|*B|妈妈
+## Hành động và kết quả|做事
+# Đi ra, đi vào|Hướng của hành động
+g|来 về phía người nói, 去 ra xa|出来 là "ra đây", 出去 là "ra kia". 进来, 进去, 回来, 回去, 上来, 上去, 下来, 下去, 过来, 过去 đều theo quy tắc này.
+w|出=ra;进=vào;出来=ra đây;出去=ra ngoài;进来=vào đây;进去=vào trong;回来=trở về đây;回去=trở về đó;过来=qua đây;过去=qua đó
+请进来，外面很冷。|Mời vào, bên ngoài lạnh lắm.
+他出去了，还没回来。|Anh ấy ra ngoài rồi, chưa về.
+你过来看看。|Bạn qua đây xem.
+我想回去休息。|Tôi muốn về nghỉ.
+孩子从房间里出来了。|Đứa bé từ trong phòng ra rồi.
+# Lên, xuống, đứng dậy|Nói tiếp về hướng
+g|起来 cũng là "bắt đầu"|Ngoài nghĩa "dậy, đứng lên", 起来 còn chỉ việc bắt đầu: 他笑起来了 là "anh ấy bật cười".
+w|上来=lên đây;上去=lên đó;下来=xuống đây;下去=xuống đó;起来=dậy, đứng lên; bắt đầu;走=đi bộ; rời đi;走路=đi bộ;跑=chạy;站=đứng; bến;笑=cười
+你下来吧，我在楼下。|Bạn xuống đi, tôi ở dưới nhà.
+他从椅子上站起来。|Anh ấy đứng dậy khỏi ghế.
+听了我的话，她笑起来了。|Nghe tôi nói, cô ấy bật cười.
+太高了，我上不去。|Cao quá, tôi không lên được.
+我走路去公司，不跑。|Tôi đi bộ đến công ty, không chạy.
+# Lấy, đưa, mở, giặt|Động tác tay
+g|把 sẽ học sau, giờ dùng câu thường|Động từ một chữ thường đi với danh từ: 洗手 (rửa tay), 打开门 (mở cửa), 拿东西 (cầm đồ).
+w|拿=cầm, lấy;打=đánh; gọi (điện);打开=mở ra;洗=giặt, rửa;手=tay;动=động, cử động;送=tặng; đưa tiễn;包=túi; gói;门=cửa;放=đặt; thả
+请打开门。|Xin mở cửa.
+吃饭前要洗手。|Trước khi ăn phải rửa tay.
+他送我一个包。|Anh ấy tặng tôi một cái túi.
+你手里拿的是什么？|Bạn cầm gì trong tay thế?
+不要动，它在睡觉。|Đừng động, nó đang ngủ.
+# Làm xong, làm sai|Kết quả của việc làm
+g|Bổ ngữ kết quả|Đặt từ chỉ kết quả ngay sau động từ: 做完 (làm xong), 写错 (viết sai), 听懂 (nghe hiểu). Phủ định dùng 没: 没听懂.
+w|完=xong, hết;错=sai;懂=hiểu;忘=quên;记得=nhớ;准备=chuẩn bị;开始=bắt đầu;事情=sự việc;告诉=nói cho biết;教=dạy
+我做完了，你开始吧。|Tôi làm xong rồi, bạn bắt đầu đi.
+对不起，我写错了。|Xin lỗi, tôi viết sai rồi.
+你听懂了吗？|Bạn nghe hiểu chưa?
+我忘了告诉你这件事情。|Tôi quên nói với bạn chuyện này.
+老师教我们写汉字，我都记得。|Thầy dạy chúng tôi viết chữ Hán, tôi đều nhớ.
+# Để, bị, nhường|Khiến ai làm gì
+g|让 và 给|让 cộng người cộng động từ là "để, bảo ai làm gì": 妈妈让我买菜. 跟 là "với, cùng", đặt trước động từ: 我跟你去.
+w|让=để, bảo, khiến;跟=với, cùng; đi theo;帮=giúp;帮忙=giúp đỡ;介绍=giới thiệu;希望=hy vọng;得=trợ từ nối động từ với bổ ngữ;着=trợ từ: trạng thái đang giữ;地[de]=trợ từ nối trạng ngữ với động từ;过=trợ từ: đã từng; qua
+妈妈让我去买菜。|Mẹ bảo tôi đi mua rau.
+你跟我去吧，帮帮忙。|Bạn đi cùng tôi đi, giúp một tay.
+他说得很快。|Anh ấy nói rất nhanh.
+我去过中国，希望再去。|Tôi từng đi Trung Quốc, mong được đi lại.
+她高兴地介绍自己。|Cô ấy vui vẻ giới thiệu bản thân.
+@d Nhờ bạn giúp
+A:你能帮我一个忙吗？|Bạn giúp tôi một việc được không?
+B:可以，什么事情？|Được, việc gì?
+A:这个汉字我不懂，你教教我。|Chữ Hán này tôi không hiểu, bạn dạy tôi với.
+B:这是“进”，进来的进。|Đây là chữ "tiến", tiến trong "tiến vào".
+A:我写对了吗？|Tôi viết đúng chưa?
+B:这里错了，你再写一次。|Chỗ này sai rồi, bạn viết lại một lần đi.
+?A不懂什么？|*一个汉字|一本书|一个电话
+?B让A做什么？|回家|*再写一次|打开门
+## Đi lại và nơi chốn|走路和地方
+# Trái, phải, trước, sau|Vị trí
+g|面 và 边|前面, 后面, 上面, 下面, 里面, 外面 và 左边, 右边, 旁边. Vật làm mốc đứng trước: 学校的旁边 là "bên cạnh trường".
+w|前面=phía trước;后面=phía sau;上面=bên trên;下面=bên dưới;里面=bên trong;外面=bên ngoài;左=trái;右=phải;左边=bên trái;右边=bên phải;旁边=bên cạnh
+银行在学校的左边。|Ngân hàng ở bên trái trường học.
+商店后面有一家医院。|Phía sau cửa hàng có một bệnh viện.
+他坐在我旁边。|Anh ấy ngồi cạnh tôi.
+书在下面，不在上面。|Sách ở dưới, không ở trên.
+从这里往右走，前面就是。|Từ đây đi về bên phải, phía trước là tới.
+# Đường xa hay gần?|Hỏi khoảng cách
+g|A 离 B 远|"A cách B xa" là A 离 B 远. Hỏi: 你家离公司远吗？
+w|离=cách;远=xa;近=gần;路=đường;路上=trên đường;往=về phía;门口=cửa ra vào;站=bến, ga; đứng;车站=bến xe, nhà ga;楼=tòa nhà; tầng
+你家离公司远吗？|Nhà bạn cách công ty xa không?
+不远，走路十分钟。|Không xa, đi bộ mười phút.
+我在车站门口等你。|Tôi đợi bạn ở cửa bến xe.
+往前走，那个高楼就是。|Đi thẳng, tòa nhà cao kia chính là nó.
+我在路上，很快就到。|Tôi đang trên đường, sắp tới rồi.
+# Tàu xe và vé|Đi bằng gì
+g|Hậu tố 票 cho mọi loại vé|票 là vé: 车票, 机票, 门票, 电影票. Lượng từ là 张: 一张票.
+w|票=vé;机票=vé máy bay;门票=vé vào cửa;机场=sân bay;地铁=tàu điện ngầm;公交车=xe buýt;打车=gọi taxi;酒店=khách sạn;飞=bay;间=lượng từ cho phòng
+我买了一张去北京的机票。|Tôi mua một vé máy bay đi Bắc Kinh.
+坐地铁去机场很快。|Đi tàu điện ngầm ra sân bay rất nhanh.
+公交车太慢，我们打车吧。|Xe buýt chậm quá, mình gọi taxi đi.
+酒店里还有一间房间。|Khách sạn còn một phòng.
+门票多少钱？|Vé vào cửa bao nhiêu tiền?
+# Đi du lịch|Ra nước ngoài
+g|快要...了|快要...了 là "sắp ... rồi": 快要开学了 là "sắp khai giảng rồi".
+w|旅游=du lịch;出国=ra nước ngoài;外国=nước ngoài;出门=ra khỏi nhà;快要=sắp;过年=ăn Tết;商场=trung tâm thương mại;饭馆=quán ăn;药店=hiệu thuốc;洗手间=nhà vệ sinh
+快要过年了，我们去旅游吧。|Sắp Tết rồi, mình đi du lịch đi.
+他没出过国。|Anh ấy chưa từng ra nước ngoài.
+请问，洗手间在哪儿？|Xin hỏi, nhà vệ sinh ở đâu?
+商场旁边有药店和饭馆。|Cạnh trung tâm thương mại có hiệu thuốc và quán ăn.
+外国朋友喜欢这个地方。|Bạn bè nước ngoài thích chỗ này.
+@d Hỏi đường
+A:请问，地铁站怎么走？|Xin hỏi, đến ga tàu điện ngầm đi thế nào?
+B:往前走，到路口往左走。|Đi thẳng, đến ngã rẽ thì rẽ trái.
+A:远吗？|Có xa không?
+B:不远，走五分钟就到了。|Không xa, đi năm phút là tới.
+A:旁边有洗手间吗？|Bên cạnh có nhà vệ sinh không?
+B:有，在车站里面。|Có, ở bên trong ga.
+?地铁站离这儿远吗？|很远|*不远|不知道
+?洗手间在哪儿？|*在车站里面|在路口|在饭馆
+## Thân thể, sở thích, màu sắc|身体和爱好
+# Đau ở đâu?|Nói với bác sĩ
+g|Chủ ngữ là người, vị ngữ là "đầu đau"|"Tôi đau đầu" là 我头疼, từng chữ là "tôi đầu đau".
+w|身体=cơ thể, sức khỏe;头=đầu;眼睛=mắt;疼=đau;药=thuốc;累=mệt;舒服=dễ chịu;坏=hỏng; xấu;床=giường;一会儿=một lát
+我头疼，眼睛也不舒服。|Tôi đau đầu, mắt cũng khó chịu.
+你太累了，在床上休息一会儿。|Bạn mệt quá rồi, nằm giường nghỉ một lát đi.
+这个药一天吃几次？|Thuốc này một ngày uống mấy lần?
+爷爷身体很好。|Ông nội sức khỏe tốt.
+我的手机坏了。|Điện thoại tôi hỏng rồi.
+# Thể thao|Bóng và bơi
+g|打, 踢, 游|Bóng dùng tay thì 打: 打篮球. Bóng đá thì 踢: 踢足球. Bơi là 游泳, động từ gồm hai phần nên nói 游一次泳, 游得快.
+w|运动=vận động, thể thao;球=bóng;足球=bóng đá;篮球=bóng rổ;踢=đá;游泳=bơi;游=bơi; đi chơi;跑步=chạy bộ;跳舞=nhảy múa;爱好=sở thích
+你的爱好是什么？|Sở thích của bạn là gì?
+我喜欢踢足球，不喜欢打篮球。|Tôi thích đá bóng, không thích chơi bóng rổ.
+她每天早上跑步。|Sáng nào cô ấy cũng chạy bộ.
+我不会游泳，但是会跳舞。|Tôi không biết bơi nhưng biết nhảy.
+运动后身体很舒服。|Vận động xong người rất dễ chịu.
+# Màu sắc và quần áo|Đỏ, xanh, trắng, đen
+g|Màu cộng 色|Màu đứng trước danh từ thêm 的: 红色的包. Hỏi màu: 什么颜色？
+w|颜色=màu sắc;红色=màu đỏ;绿色=màu xanh lá;白色=màu trắng;黑色=màu đen;裤子=quần;手表=đồng hồ đeo tay;书包=cặp sách;条=lượng từ cho vật dài;长=dài;最=nhất
+你最喜欢什么颜色？|Bạn thích màu gì nhất?
+我买了一条黑色的裤子。|Tôi mua một chiếc quần đen.
+那条红色的太长了。|Chiếc màu đỏ kia dài quá.
+她的书包是绿色的，手表是白色的。|Cặp của cô ấy màu xanh lá, đồng hồ màu trắng.
+这种颜色不好看。|Màu này không đẹp.
+# Đồ ăn thức uống khác|Trà, cá, thịt
+g|Màu trà|红茶 là trà đen (người Trung gọi theo màu nước trà đỏ), 绿茶 là trà xanh, 奶茶 là trà sữa.
+w|绿茶=trà xanh;红茶=trà đen, hồng trà;奶茶=trà sữa;鱼=cá;肉=thịt;花=hoa; tiêu (tiền);鸟=chim;名=tên; lượng từ cho người theo nghề;位=lượng từ lịch sự cho người;等=đợi
+三位先生想喝绿茶还是红茶？|Ba vị muốn uống trà xanh hay hồng trà?
+我不吃肉，只吃鱼。|Tôi không ăn thịt, chỉ ăn cá.
+请等一会儿。|Xin đợi một lát.
+女孩儿都喜欢喝奶茶吗？|Con gái đều thích uống trà sữa à?
+外面有花，也有鸟。|Bên ngoài có hoa, cũng có chim.
+@n Người bạn tốt nhất
+我最好的朋友姓王，是一名医生。|Bạn thân nhất của tôi họ Vương, là bác sĩ.
+他个子很高，喜欢穿白色的衣服。|Anh ấy dáng cao, thích mặc đồ trắng.
+他每天工作十个小时，非常累。|Mỗi ngày anh ấy làm mười tiếng, rất mệt.
+但是他还是每天早上跑步。|Nhưng sáng nào anh ấy vẫn chạy bộ.
+他说，身体好，工作才能好。|Anh ấy nói, sức khỏe tốt thì công việc mới tốt được.
+有时我们一起踢足球，有时一起喝茶。|Có khi chúng tôi cùng đá bóng, có khi cùng uống trà.
+?他的朋友做什么工作？|老师|*医生|学生
+?他每天早上做什么？|踢足球|喝茶|*跑步
+?他每天工作多长时间？|八个小时|*十个小时|五个小时
+## Học tập và cuộc sống|学习和生活
+# Ở lớp học|Thi, lớp, bút
+g|Lượng từ 本, 支, 次|本 cho sách vở, 支 cho bút, 次 cho số lần. 考 là "thi", 考试 vừa là động từ vừa là danh từ.
+w|班=lớp; ca làm;教室=phòng học;高中=trường cấp ba;考=thi;考试=kỳ thi;题=câu hỏi, đề bài;词=từ;笔=bút;本子=quyển vở;开学=khai giảng;次=lần
+我们班有三十个学生。|Lớp tôi có ba mươi học sinh.
+明天考试，题不难。|Mai thi, đề không khó.
+这个词是什么意思？|Từ này nghĩa là gì?
+九月一号开学。|Ngày mùng một tháng chín khai giảng.
+教室里有笔和本子。|Trong phòng học có bút và vở.
+# Người và tên họ|Ông bà, trẻ con
+g|Họ đứng trước tên|姓 là họ. Hỏi lịch sự: 您贵姓？ Trả lời: 我姓阮.
+w|姓=họ là;姓名=họ tên;爷爷=ông nội;奶奶=bà nội;丈夫=chồng;妻子=vợ;男孩儿=bé trai;女孩儿=bé gái;小孩儿=trẻ con;个子=vóc dáng, chiều cao;生日=sinh nhật
+您贵姓？我姓王。|Ngài họ gì ạ? Tôi họ Vương.
+请写您的姓名和生日。|Xin viết họ tên và ngày sinh của ngài.
+爷爷和奶奶住在一起。|Ông bà nội sống cùng nhau.
+她丈夫个子很高。|Chồng cô ấy cao.
+那个男孩儿的妈妈是他妻子。|Mẹ của bé trai kia là vợ anh ấy.
+# Trên mạng|Lên mạng, hình ảnh
+g|有时...有时...|有时...有时... là "có khi ... có khi ...". 经常 là "thường xuyên", đứng trước động từ.
+w|上网=lên mạng;网上=trên mạng;有时=có khi;经常=thường xuyên;有意思=thú vị;没意思=chán;意思=ý nghĩa;画=vẽ; bức tranh;小时候=hồi nhỏ;从小=từ nhỏ
+我经常在网上买东西。|Tôi thường mua đồ trên mạng.
+这个电影没意思，那个有意思。|Phim này chán, phim kia hay.
+我小时候喜欢画画。|Hồi nhỏ tôi thích vẽ tranh.
+有时上网，有时看书。|Có khi lên mạng, có khi đọc sách.
+她从小学习唱歌。|Cô ấy học hát từ nhỏ.
+# Nối câu cho mượt|Tuy, nhưng, hay là
+g|虽然...但是...|虽然...但是... là "tuy ... nhưng ...". Tiếng Trung dùng đủ cả hai vế, giống tiếng Việt.
+w|虽然=tuy, mặc dù;但=nhưng;还是=hay là; vẫn;可能=có thể, có lẽ;这样=như thế này;那样=như thế kia;这么=thế này, đến thế;那么=thế thì; đến thế;别=đừng;一起=cùng nhau
+虽然很累，但他还是去上班。|Tuy rất mệt nhưng anh ấy vẫn đi làm.
+今天可能下雨，别忘了拿伞。|Hôm nay có thể mưa, đừng quên cầm ô.
+你为什么这么高兴？|Sao bạn vui thế?
+这样写对，那样写不对。|Viết thế này đúng, viết thế kia không đúng.
+那么，我们一起去吧。|Thế thì mình cùng đi nhé.
+# Mỗi ngày một chút|Thói quen tốt
+g|每...都...|每 là "mỗi", thường đi với 都: 每天都学 là "ngày nào cũng học".
+w|每=mỗi;周=tuần;自己=tự mình, bản thân;时=lúc, khi;正=đúng lúc, đang;面=mặt; mì;快乐=vui vẻ, hạnh phúc;不错=không tệ, khá tốt;不好意思=ngại quá, xin lỗi;啊=trợ từ cảm thán;阴=âm u, nhiều mây;晴=trời nắng, quang
+我每天都自己做饭。|Ngày nào tôi cũng tự nấu cơm.
+生日快乐！|Chúc mừng sinh nhật!
+你的中文真不错啊！|Tiếng Trung của bạn khá thật đấy!
+不好意思，我来晚了。|Ngại quá, tôi đến muộn.
+上周天阴，这周天晴。|Tuần trước trời âm u, tuần này trời nắng.
+@d Hẹn học chung
+A:下周考试，我们一起学习吧。|Tuần sau thi rồi, mình học cùng nhau đi.
+B:好啊！在教室还是在你家？|Được! Ở phòng học hay ở nhà bạn?
+A:在我家，我奶奶做饭很好吃。|Ở nhà tôi, bà nội tôi nấu ăn ngon lắm.
+B:不好意思，会不会太忙？|Ngại quá, có bận quá không?
+A:没关系，她喜欢热闹。|Không sao, bà thích đông vui.
+B:那我周六上午过去。|Vậy sáng thứ bảy tôi qua.
+?他们在哪儿学习？|教室|*A的家|饭馆
+?B什么时候去？|*周六上午|周日上午|今天晚上
+@n Vì sao tôi học tiếng Trung
+我从小喜欢历史，现在学习经济。|Tôi thích lịch sử từ nhỏ, giờ học kinh tế.
+我想自己看中文的书和新闻。|Tôi muốn tự đọc sách và tin tức tiếng Trung.
+虽然汉字很难，但是非常有意思。|Tuy chữ Hán khó nhưng rất thú vị.
+我每天学一个小时，有时在家，有时在路上。|Mỗi ngày tôi học một tiếng, có khi ở nhà, có khi trên đường.
+刚开始我听不懂，现在能听懂一点儿了。|Lúc mới bắt đầu tôi nghe không hiểu, giờ nghe hiểu được một chút rồi.
+我希望明年能去中国看看。|Tôi hy vọng sang năm có thể sang Trung Quốc xem sao.
+?他为什么学中文？|想做老师|*想看中文书和新闻|想住在中国
+?他每天学多长时间？|半个小时|*一个小时|两个小时
+?他现在怎么样？|都能听懂|听不懂|*能听懂一点儿

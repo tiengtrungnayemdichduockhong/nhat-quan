@@ -4,6 +4,8 @@ App học tiếng Trung từ số 0 đến tiếng Trung kinh tế, chạy ngay 
 
 Tiến độ học và khóa Gemini chỉ lưu trong trình duyệt của người dùng, không nằm ở đây.
 
+Mã nguồn và hướng dẫn tự sửa, thêm bài: [ma-nguon/README.md](ma-nguon/README.md).
+
 ## Nguồn dữ liệu
 
 - Nghĩa tiếng Việt: [CVDICT](https://github.com/ph0ngp/CVDICT), CC BY-SA 4.0, dựa trên CC-CEDICT, đã rút gọn và sửa một phần

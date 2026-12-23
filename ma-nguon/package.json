@@ -1,0 +1,1 @@
+{"name":"nhat-quan","private":true,"scripts":{"build":"node build.cjs"},"dependencies":{"hanzi-writer":"3.7.3","hanzi-writer-data":"2.0.1","pinyin-pro":"3.29.5","ts-fsrs":"4.7.1"}}

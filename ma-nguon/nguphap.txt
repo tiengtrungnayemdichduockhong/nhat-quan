@@ -1,0 +1,587 @@
+## 0
+# A là B|A + 是 + B|是
+e|是 nối hai danh từ, giống chữ "là". Không chia theo người, không đổi theo thời gian: tôi, bạn, họ đều dùng 是. Phủ định là 不是.
+e|Tên nước đứng trước chữ 人: 越南人 là "người Việt Nam".
+x|我是人越南。|我是越南人。|Từ bổ nghĩa luôn đứng trước danh từ chính, ngược với tiếng Việt.
+s|我是越南人。|Tôi là người Việt Nam.
+s|他是老师。|Anh ấy là giáo viên.
+s|我不是老师。|Tôi không phải là giáo viên.
+s|她是我的朋友。|Cô ấy là bạn tôi.
+f|我＿学生。|*是|不|吗|Tôi là học sinh.
+f|他＿中国人，他是越南人。|*不是|是|没|Anh ấy không phải người Trung Quốc, anh ấy là người Việt Nam.
+t|Tôi là học sinh.|我是学生
+t|Cô ấy không phải là giáo viên.|她不是老师
+o|Giới thiệu bạn là ai bằng một câu có 是.|我是越南人。|Tôi là người Việt Nam.
+# Hỏi có không: 吗|Câu kể + 吗？|吗
+e|Muốn hỏi "có phải... không", giữ nguyên câu kể rồi thêm 吗 vào cuối. Không đảo từ, không thêm gì ở giữa.
+e|Trả lời bằng cách nhắc lại động từ: 是 hoặc 不是, 去 hoặc 不去. Tiếng Trung không có một từ "có" dùng chung cho mọi câu.
+x|吗你是老师？|你是老师吗？|吗 chỉ đứng cuối câu.
+x|你叫什么名字吗？|你叫什么名字？|Câu đã có từ hỏi (什么, 谁, 哪儿) thì không thêm 吗.
+s|你是学生吗？|Bạn là học sinh phải không?
+s|你好吗？|Bạn khỏe không?
+s|你是中国人吗？|Bạn là người Trung Quốc phải không?
+f|你是老师＿？|*吗|不|是|Bạn là giáo viên phải không?
+f|你＿中国人吗？|*是|吗|不|Bạn là người Trung Quốc phải không?
+t|Bạn là người Việt Nam phải không?|你是越南人吗
+t|Anh ấy là học sinh phải không?|他是学生吗
+o|Viết một câu hỏi có 吗 để hỏi người mới quen.|你是学生吗？|Bạn là học sinh phải không?
+# Từ để hỏi đứng yên tại chỗ|什么 / 谁 / 哪儿 / 多少 ở đúng vị trí câu trả lời|什么,谁,哪,多少,几
+e|Giống tiếng Việt: từ hỏi nằm đúng chỗ của câu trả lời. "Bạn tên là gì?" là 你叫什么名字？
+e|什么 là gì, 谁 là ai, 哪儿 là ở đâu, 多少 là bao nhiêu, 几 là mấy (số nhỏ, dưới 10, phải đi với lượng từ).
+x|什么你叫名字？|你叫什么名字？|Không đưa từ hỏi lên đầu câu như tiếng Anh.
+s|你叫什么名字？|Bạn tên là gì?
+s|他是谁？|Anh ấy là ai?
+s|这是谁的书？|Đây là sách của ai?
+s|你去哪儿？|Bạn đi đâu?
+f|你叫＿名字？|*什么|谁|哪儿|Bạn tên là gì?
+f|这是＿的书？|*谁|什么|吗|Đây là sách của ai?
+t|Cô ấy là ai?|她是谁
+t|Bạn đi đâu?|你去哪儿|你去哪里|你去哪
+o|Viết một câu hỏi bắt đầu bằng 你 và có 什么.|你学什么？|Bạn học gì?
+# Của: 的 đứng ngược với tiếng Việt|Người sở hữu + 的 + vật|的
+e|Tiếng Việt: "sách của tôi". Tiếng Trung: 我的书, tức "tôi-của sách". Mọi phần bổ nghĩa đều đứng trước danh từ.
+e|Với người thân và nơi mình thuộc về, 的 thường được bỏ: 我妈妈, 我朋友.
+x|书的我|我的书|Người sở hữu đứng trước 的, vật đứng sau.
+s|这是我的书。|Đây là sách của tôi.
+s|那是老师的茶。|Kia là trà của thầy giáo.
+s|他是我的朋友。|Anh ấy là bạn của tôi.
+f|这是＿书。|*我的|的我|我是|Đây là sách của tôi.
+t|Đây là sách của bạn.|这是你的书
+t|Anh ấy là bạn của thầy giáo.|他是老师的朋友
+o|Chỉ vào một đồ vật và nói nó của ai.|这是我的书。|Đây là sách của tôi.
+# Lượng từ: đếm vật phải có từ đi kèm|Số + lượng từ + danh từ|个,本,杯,块
+e|Tiếng Việt nói "một quyển sách", tiếng Trung cũng vậy: 一本书. Nhưng tiếng Trung bắt buộc hơn: ngay cả người cũng cần lượng từ, 一个人.
+e|Chưa nhớ lượng từ riêng thì dùng 个. Hai vật là 两, không dùng 二: 两个人.
+x|三人朋友|三个朋友|Giữa số và danh từ phải có lượng từ.
+x|二个人|两个人|Đếm số lượng "hai" thì dùng 两.
+s|我有两本书。|Tôi có hai quyển sách.
+s|我要一杯茶。|Tôi muốn một cốc trà.
+s|他有三个朋友。|Anh ấy có ba người bạn.
+f|我买两＿书。|*本|个人|杯|Tôi mua hai quyển sách.
+f|＿个朋友|*两|二|第二|Hai người bạn
+t|Tôi có ba người bạn.|我有三个朋友
+t|Tôi mua một quyển sách.|我买一本书
+o|Nói bạn có bao nhiêu thứ gì đó.|我有五本书。|Tôi có năm quyển sách.
+# Tính từ làm vị ngữ: 很|Chủ ngữ + 很 + tính từ|很,太
+e|Khi mô tả "cà phê đắt", tiếng Trung không dùng 是. Phải nói 咖啡很贵. Chữ 很 ở đây chủ yếu để nối, nghĩa "rất" khá nhẹ.
+e|Phủ định thì bỏ 很, dùng 不: 不贵. Quá mức thì dùng 太……了: 太贵了！
+x|咖啡是贵。|咖啡很贵。|Tính từ làm vị ngữ không đi với 是.
+s|咖啡很贵。|Cà phê đắt.
+s|茶不贵。|Trà không đắt.
+s|太贵了！|Đắt quá!
+s|他很忙。|Anh ấy bận.
+f|这本书＿贵。|*很|是|吗|Quyển sách này đắt.
+f|咖啡＿贵了！|*太|很|不|Cà phê đắt quá!
+t|Trà rất rẻ.|茶很便宜
+t|Tôi không bận.|我不忙
+o|Tả một món đồ hoặc một người bằng một tính từ.|我的老师很好。|Thầy tôi rất tốt.
+# Thời gian đứng trước động từ|Chủ ngữ + thời gian + động từ|今天,明天,点
+e|Tiếng Việt để thời gian cuối câu cũng được: "tôi đi ngân hàng ngày mai". Tiếng Trung thì phải nói 我明天去银行.
+e|Thời gian đi từ lớn tới nhỏ: năm, tháng, ngày, buổi, giờ.
+x|我去银行明天。|我明天去银行。|Thời điểm không đứng cuối câu.
+s|我明天去银行。|Ngày mai tôi đi ngân hàng.
+s|今天星期一。|Hôm nay là thứ Hai.
+s|我今天不工作。|Hôm nay tôi không làm việc.
+f|我＿去学校。|*明天|去明天|明天的|Ngày mai tôi đi đến trường.
+t|Hôm nay tôi đi ngân hàng.|我今天去银行|今天我去银行
+t|Ngày mai anh ấy không làm việc.|他明天不工作|明天他不工作
+o|Nói một việc bạn sẽ làm ngày mai.|我明天去学校。|Ngày mai tôi đi đến trường.
+# Nơi chốn đứng trước động từ|Chủ ngữ + 在 + nơi + động từ|在
+e|"Tôi làm việc ở ngân hàng" là 我在银行工作, tức "tôi ở ngân hàng làm việc". Đây là lỗi người Việt mắc nhiều nhất.
+e|Khi chỉ nói đang ở đâu, 在 là động từ: 我在银行.
+x|我工作在银行。|我在银行工作。|Cụm 在 + nơi chốn đặt trước động từ.
+s|我在银行工作。|Tôi làm việc ở ngân hàng.
+s|他在学校学习。|Anh ấy học ở trường.
+s|你在哪儿工作？|Bạn làm việc ở đâu?
+f|我＿学习。|*在学校|学校在|学校|Tôi học ở trường.
+t|Tôi học ở trường.|我在学校学习
+t|Cô ấy làm việc ở ngân hàng.|她在银行工作
+o|Nói bạn làm việc hoặc học ở đâu.|我在学校学习。|Tôi học ở trường.
+# Có và không có: 有, 没有|A + 有 / 没有 + B|有
+e|有 là "có". Phủ định chỉ dùng 没: 没有. Không bao giờ nói 不有.
+e|Hỏi: 你有……吗？ hoặc 你有没有……？
+x|我不有钱。|我没有钱。|有 chỉ đi với 没.
+s|我有一个朋友。|Tôi có một người bạn.
+s|我没有钱。|Tôi không có tiền.
+s|你有时间吗？|Bạn có thời gian không?
+f|我＿时间。|*没有|不有|不是|Tôi không có thời gian.
+t|Tôi không có thời gian.|我没有时间
+t|Bạn có tiền không?|你有钱吗|你有没有钱
+o|Nói một thứ bạn có và một thứ bạn không có.|我有书，没有时间。|Tôi có sách, không có thời gian.
+# 也 và 都 đứng trước động từ|Chủ ngữ + 也 / 都 + động từ|也,都
+e|也 là "cũng", 都 là "đều". Hai chữ luôn đứng sau chủ ngữ, trước động từ. Dùng cả hai thì 也 đứng trước: 他们也都是学生.
+x|也我是学生。|我也是学生。|也 không đứng trước chủ ngữ.
+s|我也是学生。|Tôi cũng là học sinh.
+s|他也有书。|Anh ấy cũng có sách.
+s|我们都很忙。|Chúng tôi đều bận.
+f|他是学生，我＿是学生。|*也|都|不|Anh ấy là học sinh, tôi cũng là học sinh.
+t|Tôi cũng là người Việt Nam.|我也是越南人
+t|Chúng tôi đều là học sinh.|我们都是学生
+o|Viết câu có 也 để nói bạn giống một người khác.|我也学中文。|Tôi cũng học tiếng Trung.
+# Muốn, cần, biết, có thể|Chủ ngữ + 想 / 要 / 会 / 能 + động từ|想,要,会,能
+e|想 là muốn, nhẹ. 要 là muốn dứt khoát hoặc sắp làm. 会 là biết nhờ học. 能 là đủ điều kiện để làm.
+e|Các từ này đứng trước động từ, phủ định bằng 不 đặt trước chúng: 我不会说中文.
+x|我说会中文。|我会说中文。|会 đứng trước động từ chính.
+x|我能说中文，因为我学了。|我会说中文。|Kỹ năng học được thì dùng 会.
+s|我想喝咖啡。|Tôi muốn uống cà phê.
+s|我会说一点儿中文。|Tôi biết nói một chút tiếng Trung.
+s|明天我不能来。|Ngày mai tôi không đến được.
+f|我＿说中文，我学了一年。|*会|是|有|Tôi biết nói tiếng Trung, tôi đã học một năm.
+f|我很忙，今天不＿去。|*能|有|是|Tôi rất bận, hôm nay không đi được.
+t|Tôi muốn học tiếng Trung.|我想学中文|我要学中文|我想学习中文
+t|Tôi không biết nói tiếng Trung.|我不会说中文
+o|Nói một việc bạn muốn làm và một việc bạn biết làm.|我想去中国，我会说中文。|Tôi muốn đi Trung Quốc, tôi biết nói tiếng Trung.
+# Việc đã xảy ra: 了 và 没|Động từ + 了 + tân ngữ / 没 + động từ|了,没
+e|Động từ + 了 nói việc đã hoàn thành: 我买了一本书. Không phải cứ quá khứ là có 了; thói quen ngày trước không dùng 了.
+e|Phủ định dùng 没 và bỏ 了: 我没买书.
+x|我没买了书。|我没买书。|Đã có 没 thì bỏ 了.
+x|我不买书昨天。|我昨天没买书。|Việc chưa xảy ra trong quá khứ dùng 没, không dùng 不.
+s|我买了一本书。|Tôi đã mua một quyển sách.
+s|他没来。|Anh ấy không đến.
+s|价格涨了。|Giá đã tăng.
+f|昨天他＿来。|*没|不|不是|Hôm qua anh ấy không đến.
+f|我喝＿一杯茶。|*了|吗|的|Tôi đã uống một cốc trà.
+t|Tôi đã mua hai quyển sách.|我买了两本书
+t|Hôm nay tôi không mua cà phê.|我今天没买咖啡|今天我没买咖啡|我今天不买咖啡
+o|Nói một việc bạn đã làm hôm nay.|我今天买了一本书。|Hôm nay tôi đã mua một quyển sách.
+# So sánh hơn: 比|A + 比 + B + tính từ|比
+e|"A lớn hơn B" là A 比 B 大. Tính từ đặt cuối câu, không thêm 很. Muốn nói rõ hơn bao nhiêu thì để sau tính từ: 贵一点儿, 贵两块钱.
+e|Phủ định thường dùng 没有: 越南没有中国大 (Việt Nam không lớn bằng Trung Quốc).
+x|中国大比越南。|中国比越南大。|比 + vật so sánh đứng trước tính từ.
+x|咖啡比茶很贵。|咖啡比茶贵。|Trong câu 比 không dùng 很; muốn nhấn thì dùng 更.
+s|中国比越南大。|Trung Quốc lớn hơn Việt Nam.
+s|咖啡比茶贵。|Cà phê đắt hơn trà.
+s|今天比昨天冷。|Hôm nay lạnh hơn hôm qua.
+f|咖啡＿茶贵。|*比|是|很|Cà phê đắt hơn trà.
+t|Trà rẻ hơn cà phê.|茶比咖啡便宜
+t|Anh ấy bận hơn tôi.|他比我忙
+o|So sánh hai thứ bất kỳ.|书比咖啡贵。|Sách đắt hơn cà phê.
+# Vì, nên, nhưng, nếu|因为…所以… / 但是 / 如果…就…|因为,所以,但是,如果,就
+e|Tiếng Trung hay dùng đủ cặp: 因为……所以……, 如果……就……. Trong vế sau của 如果, chữ 就 đứng sau chủ ngữ.
+x|如果你忙，就我明天来。|如果你忙，我就明天来。|就 đứng sau chủ ngữ, trước động từ.
+s|因为太贵，所以我没买。|Vì đắt quá nên tôi không mua.
+s|我想去，但是没有时间。|Tôi muốn đi nhưng không có thời gian.
+s|如果你忙，我就明天来。|Nếu bạn bận thì ngày mai tôi đến.
+f|＿太贵，所以我没买。|*因为|但是|如果|Vì đắt quá nên tôi không mua.
+f|如果便宜，我＿买。|*就|所以|因为|Nếu rẻ thì tôi mua.
+t|Tôi rất bận, nhưng tôi muốn học tiếng Trung.|我很忙，但是我想学中文|我很忙，但是想学中文
+t|Nếu đắt thì tôi không mua.|如果贵，我就不买|如果很贵，我就不买|如果太贵，我就不买
+o|Giải thích vì sao bạn học tiếng Trung, dùng 因为……所以…….|因为我喜欢历史，所以我学中文。|Vì tôi thích lịch sử nên tôi học tiếng Trung.
+## 1
+# Đang làm: 正在, 在, 呢|Chủ ngữ + (正)在 + động từ (+ 呢)|在,正在
+e|正在 hoặc 在 đặt trước động từ nghĩa là "đang". Có thể thêm 呢 cuối câu cho tự nhiên. Phủ định là 没在.
+x|我看书在。|我在看书。|在 chỉ việc đang làm luôn đứng trước động từ.
+s|我正在看书。|Tôi đang đọc sách.
+s|她在打电话呢。|Cô ấy đang gọi điện thoại.
+s|你在做什么？|Bạn đang làm gì?
+f|他＿吃饭。|*正在|正|了|Anh ấy đang ăn cơm.
+t|Tôi đang học tiếng Trung.|我在学中文|我正在学中文|我在学习中文|我正在学习中文
+t|Mẹ đang nấu cơm.|妈妈在做饭|妈妈正在做饭
+o|Nói bạn đang làm gì lúc này.|我正在学习。|Tôi đang học.
+# Đã từng: 过|Động từ + 过|过
+e|过 nói một trải nghiệm đã từng có, không nói khi nào. Phủ định vẫn giữ 过: 没去过.
+e|So sánh: 他去了中国 là anh ấy đã sang (có thể còn ở đó). 他去过中国 là anh ấy từng đi, nay đã về.
+x|我没去了中国。|我没去过中国。|Chưa từng thì dùng 没 + động từ + 过.
+s|我去过北京。|Tôi từng đi Bắc Kinh.
+s|我没吃过中国菜。|Tôi chưa từng ăn món Trung Quốc.
+s|你看过这本书吗？|Bạn đã đọc quyển sách này chưa?
+f|你去＿中国吗？|*过|在|的|Bạn đã từng đi Trung Quốc chưa?
+t|Tôi chưa từng đi Trung Quốc.|我没去过中国|我没有去过中国
+t|Tôi đã từng đọc quyển sách này.|我看过这本书
+o|Nói một nơi bạn từng đi và một nơi chưa từng đi.|我去过北京，没去过上海。|Tôi từng đi Bắc Kinh, chưa từng đi Thượng Hải.
+# Cái này, cái kia: 这, 那 + lượng từ|这 / 那 + lượng từ + danh từ|这,那
+e|"Quyển sách này" là 这本书, tức "này-quyển-sách". 这 đứng đầu, sau nó là lượng từ, không được bỏ. Số nhiều dùng 些: 这些书.
+x|书这本很好。|这本书很好。|这 đứng trước, không đứng sau danh từ như "này" trong tiếng Việt.
+s|这本书很好。|Quyển sách này rất hay.
+s|那个人是谁？|Người kia là ai?
+s|这些苹果很便宜。|Những quả táo này rất rẻ.
+f|＿很有意思。|*这本书|书这本|这书本|Quyển sách này rất thú vị.
+t|Người này là bạn tôi.|这个人是我的朋友|这个人是我朋友
+t|Những quyển sách kia rất đắt.|那些书很贵
+o|Nhận xét một vật ở gần bạn, dùng 这.|这杯咖啡很好喝。|Cốc cà phê này rất ngon.
+# Cụm dài + 的 + danh từ|Câu nhỏ + 的 + danh từ|的
+e|"Quyển sách tôi mua hôm qua" là 我昨天买的书. Cả câu nhỏ đứng trước 的, danh từ đứng cuối. Đọc hiểu tiếng Trung phần lớn là tìm danh từ sau 的.
+x|书我昨天买很好。|我昨天买的书很好。|Phần bổ nghĩa đứng trước, và phải có 的.
+s|我昨天买的书很有意思。|Quyển sách tôi mua hôm qua rất thú vị.
+s|这是妈妈做的菜。|Đây là món mẹ nấu.
+s|穿红衣服的人是我姐姐。|Người mặc áo đỏ là chị tôi.
+f|这是我＿。|*买的水果|水果买的|买水果的|Đây là hoa quả tôi mua.
+t|Đây là món tôi nấu.|这是我做的菜
+t|Quyển sách bạn mua rất hay.|你买的书很好|你买的书很有意思
+o|Viết một câu có cụm "động từ + 的 + danh từ".|我喜欢妈妈做的菜。|Tôi thích món mẹ nấu.
+# Khen chê cách làm: 得|Động từ + 得 + (很) + tính từ|得
+e|"Nói nhanh" là 说得很快: động từ, rồi 得, rồi nhận xét. Có tân ngữ thì đưa tân ngữ lên trước: 他中文说得很好.
+e|Phủ định đặt ở phần nhận xét: 说得不好.
+x|他说中文很好得。|他中文说得很好。|得 đứng ngay sau động từ.
+s|他说得很快。|Anh ấy nói rất nhanh.
+s|她中文说得很好。|Cô ấy nói tiếng Trung rất tốt.
+s|我写得不好。|Tôi viết không đẹp.
+f|他跑＿很快。|*得|的|了|Anh ấy chạy rất nhanh.
+t|Bạn nói rất tốt.|你说得很好
+t|Tôi đi rất chậm.|我走得很慢
+o|Nhận xét một người làm việc gì đó tốt hay không tốt.|我妹妹唱歌唱得很好。|Em gái tôi hát rất hay.
+# Kéo dài bao lâu|Động từ + (了) + khoảng thời gian|小时,分钟,年
+e|Thời điểm (lúc 8 giờ) đứng trước động từ. Khoảng thời gian (trong 2 tiếng) đứng sau động từ. Nhầm hai loại này là lỗi rất phổ biến.
+x|我两个小时学习。|我学习两个小时。|Khoảng thời gian đứng sau động từ.
+s|我每天学习一个小时。|Mỗi ngày tôi học một tiếng.
+s|我学了一年中文。|Tôi đã học tiếng Trung một năm.
+s|他睡了八个小时。|Anh ấy đã ngủ tám tiếng.
+f|我每天＿。|*运动三十分钟|三十分钟运动|运动在三十分钟|Mỗi ngày tôi tập thể dục 30 phút.
+t|Mỗi ngày tôi học hai tiếng.|我每天学习两个小时|每天我学习两个小时|我每天学两个小时
+t|Tôi đã học tiếng Trung ba năm.|我学了三年中文|我学了三年的中文|我学中文学了三年
+o|Nói mỗi ngày bạn học hoặc làm việc bao lâu.|我每天工作八个小时。|Mỗi ngày tôi làm việc tám tiếng.
+# Từ đâu đến đâu: 从, 到, 离|从 A 到 B / A 离 B + 远|从,到,离
+e|从 là "từ", 到 là "đến", dùng cho cả nơi chốn lẫn thời gian. Khoảng cách dùng 离: 我家离学校很远.
+x|我家从学校很远。|我家离学校很远。|Nói xa gần thì dùng 离, không dùng 从.
+s|我从星期一到星期五工作。|Tôi làm việc từ thứ Hai đến thứ Sáu.
+s|从我家到公司要半个小时。|Từ nhà tôi đến công ty mất nửa tiếng.
+s|学校离我家很近。|Trường học cách nhà tôi rất gần.
+f|公司＿我家不远。|*离|从|到|Công ty cách nhà tôi không xa.
+t|Nhà tôi cách trường học rất xa.|我家离学校很远
+t|Tôi học từ tám giờ đến mười giờ.|我从八点到十点学习|我从八点学到十点|我从八点学习到十点
+o|Nói nhà bạn cách nơi học hoặc làm việc xa hay gần.|我家离公司不远。|Nhà tôi cách công ty không xa.
+# Cho, với, cùng: 给, 跟, 和|Chủ ngữ + 给 / 跟 + người + động từ|给,跟,和
+e|"Gọi điện cho mẹ" là 给妈妈打电话: người nhận đứng trước động từ. "Nói chuyện với bạn" là 跟朋友说话.
+x|我打电话给妈妈了一个。|我给妈妈打了一个电话。|Cụm 给 + người đặt trước động từ.
+x|我见面朋友。|我跟朋友见面。|见面 không có tân ngữ; dùng 跟 + người.
+s|我给妈妈打电话。|Tôi gọi điện cho mẹ.
+s|我跟朋友一起去。|Tôi đi cùng bạn.
+s|他给我买了一本书。|Anh ấy mua cho tôi một quyển sách.
+f|我＿朋友见面。|*跟|给|在|Tôi gặp bạn.
+t|Tôi muốn gọi điện cho bạn tôi.|我想给我的朋友打电话|我想给朋友打电话|我想给我朋友打电话
+t|Tôi đi ăn cơm cùng đồng nghiệp.|我跟同事一起去吃饭|我和同事一起去吃饭|我跟同事去吃饭|我和同事去吃饭
+o|Nói một việc bạn làm cùng ai hoặc làm cho ai.|我给弟弟买了一件衣服。|Tôi mua cho em trai một cái áo.
+# Kết quả của hành động|Động từ + 完 / 到 / 见 / 懂 / 错|完,到,见,懂,错,好
+e|Tiếng Trung tách hành động và kết quả: 看 là nhìn, 看见 là nhìn thấy; 听 là nghe, 听懂 là nghe hiểu; 做完 là làm xong. Giống "nghe ra", "làm xong" trong tiếng Việt.
+e|Phủ định bằng 没: 没听懂 là "nghe không hiểu (lần đó)".
+x|我看了他，但是他没看我。|我看见他了，但是他没看见我。|Nhìn mà thấy được thì cần 见.
+s|我听懂了。|Tôi nghe hiểu rồi.
+s|作业做完了吗？|Bài tập làm xong chưa?
+s|对不起，我说错了。|Xin lỗi, tôi nói sai rồi.
+s|我没听懂，请再说一次。|Tôi chưa nghe hiểu, xin nói lại lần nữa.
+f|我没听＿，请再说一次。|*懂|完|见|Tôi chưa nghe hiểu, xin nói lại lần nữa.
+t|Tôi nghe hiểu rồi.|我听懂了
+t|Tôi đã làm xong bài tập rồi.|我做完作业了|作业我做完了|我做完了作业
+o|Nói một việc bạn đã làm xong hôm nay.|我看完这本书了。|Tôi đã đọc xong quyển sách này.
+# Sắp rồi: 要…了, 快要…了|快(要) + động từ + 了|要,快
+e|Việc sắp xảy ra: 要下雨了, 快要开始了. Có thời gian cụ thể thì dùng 就要……了, không dùng 快要: 明天就要考试了.
+x|明天快要考试了。|明天就要考试了。|Có mốc thời gian thì dùng 就要.
+s|要下雨了。|Sắp mưa rồi.
+s|火车快要开了。|Tàu sắp chạy rồi.
+s|我明天就要考试了。|Ngày mai tôi thi rồi.
+f|快＿下雨了。|*要|在|过|Sắp mưa rồi.
+t|Sắp mưa rồi.|要下雨了|快要下雨了|快下雨了
+t|Phim sắp bắt đầu rồi.|电影要开始了|电影快要开始了|电影快开始了
+o|Nói một việc sắp xảy ra.|我的生日快要到了。|Sinh nhật tôi sắp đến rồi.
+# Đừng và phải: 别, 不要, 得, 必须|别 + động từ (+ 了)|别,要
+e|别 và 不要 là "đừng". Thêm 了 cuối câu khi bảo ngừng việc đang làm: 别说话了. Rủ nhẹ nhàng thì dùng 吧.
+x|不说话！（bảo người khác im）|别说话！|不说话 là "không nói". Ra lệnh thì dùng 别.
+s|别说话了，上课了。|Đừng nói nữa, vào học rồi.
+s|外面很冷，别出去。|Bên ngoài rất lạnh, đừng ra ngoài.
+s|我们走吧。|Chúng ta đi thôi.
+f|＿担心，没事。|*别|没|不是|Đừng lo, không sao.
+t|Đừng nói chuyện.|别说话|不要说话|别说话了
+t|Chúng ta ăn cơm đi.|我们吃饭吧
+o|Khuyên bạn mình đừng làm một việc gì.|别喝太多咖啡。|Đừng uống quá nhiều cà phê.
+## 2
+# Đưa vật lên trước: 把|Chủ ngữ + 把 + vật + động từ + phần còn lại|把
+e|Dùng 把 khi nói bạn làm gì đó với một vật cụ thể và nó thay đổi: chuyển chỗ, xong, mất, sạch. 我把书放在桌子上 là "tôi đặt sách lên bàn".
+e|Sau động từ phải có thêm gì đó (了, 完, 在…, 给…). Phủ định và 想, 要 đứng trước 把.
+x|我把书放。|我把书放在桌子上。|Câu 把 không được kết thúc bằng động từ trơ trọi.
+x|我把一本书看完了。|我把那本书看完了。|Vật sau 把 phải là vật đã xác định.
+s|我把书放在桌子上。|Tôi đặt sách lên bàn.
+s|请把门关上。|Hãy đóng cửa lại.
+s|我没把作业写完。|Tôi chưa làm xong bài tập.
+f|请＿手机给我。|*把|被|给|Hãy đưa điện thoại cho tôi.
+f|我把蛋糕＿。|*吃完了|吃|在吃|Tôi đã ăn hết bánh ngọt.
+t|Tôi đặt điện thoại lên bàn.|我把手机放在桌子上|我把手机放在桌子上了|我把手机放桌子上了
+t|Hãy đóng cửa sổ lại.|请把窗户关上|把窗户关上|请关上窗户
+o|Nhờ ai đó làm một việc với đồ vật, dùng 把.|请把那本书给我。|Hãy đưa quyển sách kia cho tôi.
+# Bị, được: 被|Vật + 被 + (người) + động từ + phần còn lại|被
+e|被 giống "bị": 我的手机被弟弟拿走了. Người làm có thể bỏ. Cũng như 把, động từ phải có phần theo sau.
+e|Tiếng Trung dùng 被 ít hơn "được" của tiếng Việt. "Cơm được nấu xong rồi" chỉ nói 饭做好了.
+x|饭被做好了。|饭做好了。|Việc bình thường, không ai thiệt hại thì không cần 被.
+s|我的手机被弟弟拿走了。|Điện thoại của tôi bị em trai lấy đi rồi.
+s|蛋糕被他吃完了。|Bánh bị anh ấy ăn hết rồi.
+s|他被老师批评了。|Bạn ấy bị thầy phê bình.
+f|我的伞＿人拿走了。|*被|把|给|Ô của tôi bị người ta lấy đi rồi.
+t|Bánh ngọt bị em gái ăn hết rồi.|蛋糕被妹妹吃完了|蛋糕被我妹妹吃完了|蛋糕被妹妹吃光了
+o|Kể một việc không may, dùng 被.|我的自行车被人骑走了。|Xe đạp của tôi bị người ta đi mất.
+# Đi ra, đi lên: bổ ngữ hướng|Động từ + 上/下/进/出/回/过 + 来/去|来,去
+e|来 là về phía người nói, 去 là ra xa. 你上来 (người nói ở trên), 你上去 (người nói ở dưới). Nơi chốn chen vào giữa: 走进教室来.
+x|他回去了家。|他回家去了。|Nơi chốn đứng trước 来, 去.
+s|老师走进来了。|Thầy giáo đi vào rồi.
+s|他跑上楼去了。|Anh ấy chạy lên lầu rồi.
+s|你什么时候回来？|Khi nào bạn về?
+f|外面下雨了，快进＿吧！（người nói ở trong）|*来|去|到|Ngoài trời mưa rồi, mau vào đi!
+t|Anh ấy đi ra ngoài rồi.|他出去了|他走出去了
+t|Thầy giáo đi vào rồi.|老师进来了|老师走进来了
+o|Tả một người di chuyển, dùng 来 hoặc 去.|孩子们跑出去了。|Bọn trẻ chạy ra ngoài rồi.
+# Làm được, không làm được|Động từ + 得 / 不 + kết quả|得,不
+e|看得见 là nhìn thấy được, 看不见 là không nhìn thấy được. 听不懂 là nghe mà không hiểu nổi. Người Trung Quốc dùng cách này nhiều hơn 不能.
+x|我不能听懂。|我听不懂。|Cố rồi mà không đạt kết quả thì dùng động từ + 不 + kết quả.
+s|老师说得太快，我听不懂。|Thầy nói nhanh quá, tôi nghe không hiểu.
+s|这么多菜，我们吃不完。|Nhiều món thế này, chúng ta ăn không hết.
+s|你看得见那个字吗？|Bạn nhìn thấy chữ kia không?
+f|字太小了，我看＿。|*不清楚|没清楚|清楚不|Chữ nhỏ quá, tôi nhìn không rõ.
+t|Tôi nghe không hiểu.|我听不懂
+t|Tôi ăn không hết.|我吃不完
+o|Nói một việc bạn không làm nổi.|作业太多，我做不完。|Bài tập nhiều quá, tôi làm không xuể.
+# Tuy nhưng, vừa vừa, càng càng|虽然…但是… / 又…又… / 越来越…|虽然,又,越
+e|虽然 đi với 但是, cả hai vế đều nên có. 又便宜又好吃 là "vừa rẻ vừa ngon". 越来越贵 là "ngày càng đắt"; 越学越有意思 là "càng học càng thú vị".
+x|天气越来越很冷。|天气越来越冷。|Sau 越来越 không thêm 很.
+s|虽然很累，但是我很高兴。|Tuy mệt nhưng tôi rất vui.
+s|这个菜又便宜又好吃。|Món này vừa rẻ vừa ngon.
+s|天气越来越冷了。|Trời ngày càng lạnh.
+f|中文＿学越有意思。|*越|又|很|Tiếng Trung càng học càng thú vị.
+f|虽然下雨，＿他还是来了。|*但是|所以|因为|Tuy trời mưa nhưng anh ấy vẫn đến.
+t|Giá nhà ngày càng đắt.|房子越来越贵|房子越来越贵了|房价越来越高|房价越来越高了|房价越来越贵
+t|Quả táo này vừa to vừa ngọt.|这个苹果又大又甜
+o|Nói một điều đang ngày càng thay đổi.|我的中文越来越好。|Tiếng Trung của tôi ngày càng tốt.
+# Trước sau, vừa thì: 先, 再, 然后, 一…就…|先…再… / 一…就…|先,再,一,就
+e|先……再……然后…… kể thứ tự. 一……就…… là "vừa... là...": 我一到家就给你打电话. Hai chữ 一 và 就 đều đứng sau chủ ngữ.
+x|一我到家就给你打电话。|我一到家就给你打电话。|一 đứng sau chủ ngữ, sát động từ.
+s|我先洗手，再吃饭。|Tôi rửa tay trước rồi mới ăn cơm.
+s|我一到家就给你打电话。|Tôi vừa về đến nhà là gọi cho bạn.
+s|他一看就懂了。|Anh ấy vừa nhìn là hiểu.
+f|他＿下课就回家。|*一|先|越|Anh ấy vừa tan học là về nhà.
+t|Tôi ăn cơm trước rồi mới làm bài tập.|我先吃饭，再做作业|我先吃饭再写作业|我先吃饭，然后做作业
+t|Tôi vừa tan làm là về nhà.|我一下班就回家
+o|Kể hai việc bạn làm buổi sáng theo thứ tự.|我先喝咖啡，再去上班。|Tôi uống cà phê trước rồi mới đi làm.
+# 才 và 就: muộn hay sớm|Thời gian + 才 / 就 + động từ|才,就
+e|Cùng một giờ, 就 cho thấy người nói thấy sớm, dễ, nhanh; 才 thấy muộn, khó, chậm. 他八点就来了 là "mới 8 giờ đã đến". 他八点才来 là "tận 8 giờ mới đến".
+e|Câu có 才 thường không có 了.
+x|他十点才来了。|他十点才来。|Với 才, bỏ 了.
+s|他六点就起床了。|Mới sáu giờ anh ấy đã dậy rồi.
+s|我昨天十二点才睡觉。|Hôm qua mãi 12 giờ tôi mới ngủ.
+f|电影八点开始，他九点＿来。|*才|就|先|Phim bắt đầu lúc 8 giờ, mãi 9 giờ anh ấy mới đến.
+t|Mãi mười giờ anh ấy mới dậy.|他十点才起床
+t|Mới bảy giờ cô ấy đã đến rồi.|她七点就来了|她七点就到了
+o|Kể một việc xảy ra muộn hơn bạn mong.|火车下午才到。|Mãi đến chiều tàu mới tới.
+# Nhấn thông tin: 是…的|是 + thời gian/nơi/cách + động từ + 的|是,的
+e|Việc đã xảy ra rồi, bạn muốn hỏi hoặc nhấn khi nào, ở đâu, bằng gì, với ai: 你是什么时候来的？ 我是坐飞机来的.
+x|你什么时候来了中国？|你是什么时候来中国的？|Hỏi chi tiết của việc đã xảy ra thì dùng 是……的, không dùng 了.
+s|你是什么时候来的？|Bạn đến khi nào vậy?
+s|我是坐飞机来的。|Tôi đến bằng máy bay.
+s|这本书是在北京买的。|Quyển sách này mua ở Bắc Kinh.
+f|我是昨天来＿。|*的|了|过|Tôi đến hôm qua.
+t|Tôi đến bằng tàu hỏa.|我是坐火车来的
+t|Quyển sách này mua ở đâu?|这本书是在哪儿买的|这本书是在哪里买的
+o|Nói bạn bắt đầu học tiếng Trung khi nào, dùng 是……的.|我是今年开始学中文的。|Tôi bắt đầu học tiếng Trung từ năm nay.
+# Trạng thái kéo dài: 着|Động từ + 着|着
+e|着 tả tư thế, trạng thái đang giữ nguyên: 门开着 (cửa đang mở), 他坐着看书 (anh ấy ngồi đọc sách). Khác 在, vốn chỉ hành động đang tiến hành.
+x|门在开。（cửa đang ở trạng thái mở）|门开着。|Tả trạng thái thì dùng 着.
+s|门开着。|Cửa đang mở.
+s|他站着吃饭。|Anh ấy đứng ăn cơm.
+s|桌子上放着一本书。|Trên bàn có đặt một quyển sách.
+f|她笑＿说：你好！|*着|了|过|Cô ấy cười nói: xin chào!
+t|Cô ấy ngồi đọc sách.|她坐着看书
+t|Trên tường treo một bức tranh.|墙上挂着一张画|墙上挂着一幅画
+o|Tả căn phòng của bạn, dùng 着.|桌子上放着我的电脑。|Trên bàn đặt máy tính của tôi.
+# Trừ, ngoài ra, chỉ cần|除了…以外 / 只要…就… / 只有…才…|除了,只要,只有
+e|除了……以外，都…… là "trừ... ra, đều"; 除了……以外，还…… là "ngoài... ra, còn". 只要……就…… là "chỉ cần... là". 只有……才…… là "chỉ có... mới".
+x|只要努力，才能学好。|只要努力，就能学好。|只要 đi với 就, 只有 đi với 才.
+s|除了他以外，大家都来了。|Trừ anh ấy ra, mọi người đều đến.
+s|除了中文以外，我还会说英语。|Ngoài tiếng Trung, tôi còn biết nói tiếng Anh.
+s|只要努力，就能学好。|Chỉ cần cố gắng là học tốt được.
+f|只有多练习，＿能说得好。|*才|就|都|Chỉ có luyện nhiều mới nói tốt được.
+t|Chỉ cần có thời gian là tôi đọc sách.|只要有时间，我就看书
+t|Ngoài cà phê ra tôi còn thích trà.|除了咖啡以外，我还喜欢茶|除了咖啡，我还喜欢茶
+o|Nói hai thứ bạn thích, dùng 除了……以外.|除了历史以外，我还喜欢经济。|Ngoài lịch sử, tôi còn thích kinh tế.
+# Bảo, để, khiến: 让, 叫, 请|A + 让 / 叫 / 请 + B + động từ|让,叫,请
+e|让 là "để, bảo, khiến": 妈妈让我早点儿睡. B vừa là người được bảo vừa là người làm việc sau. Phủ định đặt trước 让: 妈妈不让我去.
+x|妈妈让我不去。（mẹ không cho đi）|妈妈不让我去。|Không cho phép thì đặt 不 trước 让.
+s|妈妈让我早点儿回家。|Mẹ bảo tôi về nhà sớm.
+s|老师叫我们写作业。|Thầy bảo chúng tôi làm bài tập.
+s|这件事让我很高兴。|Việc này khiến tôi rất vui.
+f|医生＿他休息两天。|*让|把|被|Bác sĩ bảo anh ấy nghỉ hai ngày.
+t|Bố không cho tôi xem ti vi.|爸爸不让我看电视
+t|Việc này khiến tôi rất lo lắng.|这件事让我很担心|这件事让我很着急
+o|Nói một việc khiến bạn vui.|朋友的礼物让我很高兴。|Món quà của bạn làm tôi rất vui.
+## 3
+# Dù thế nào cũng: 不管, 即使|不管…都… / 即使…也…|不管,无论,即使
+e|不管 (hoặc 无论, trang trọng hơn) phải đi với một câu có lựa chọn: 不管多贵, 不管你去不去. Còn 即使 nêu một giả thiết: 即使很贵，我也买.
+x|不管很贵，我都买。|不管多贵，我都买。|Sau 不管 cần từ hỏi hoặc hai khả năng, không dùng 很.
+s|不管天气怎么样，他都去跑步。|Dù thời tiết thế nào anh ấy cũng đi chạy bộ.
+s|即使明天下雨，我也要去。|Dù mai có mưa tôi cũng đi.
+f|即使失败，我＿不后悔。|*也|就|才|Dù thất bại tôi cũng không hối hận.
+f|＿你同意不同意，我都要去。|*不管|即使|虽然|Dù bạn đồng ý hay không tôi cũng đi.
+t|Dù bận thế nào tôi cũng học tiếng Trung.|不管多忙，我都学中文|无论多忙，我都学中文|不管多忙，我都学习中文|不管多忙我都要学中文
+t|Dù rất mệt anh ấy cũng không nghỉ.|即使很累，他也不休息
+o|Nói một việc bạn sẽ làm dù khó thế nào.|不管多难，我都要学好中文。|Dù khó thế nào tôi cũng phải học tốt tiếng Trung.
+# Không những mà còn, thà còn hơn|不但…而且… / 与其…不如…|不但,而且,与其,不如
+e|Cùng chủ ngữ thì chủ ngữ đứng trước 不但: 他不但会说，而且会写. Khác chủ ngữ thì 不但 đứng đầu: 不但他会，我也会.
+e|与其 A 不如 B: chọn B, bỏ A.
+x|不但他会说，而且会写。|他不但会说，而且会写。|Hai vế cùng chủ ngữ thì chủ ngữ đứng trước 不但.
+s|他不但会说中文，而且说得很流利。|Anh ấy không những biết nói tiếng Trung mà còn nói rất lưu loát.
+s|与其在家等，不如自己去看看。|Thà tự đi xem còn hơn ở nhà đợi.
+f|这家店不但便宜，＿质量好。|*而且|但是|所以|Cửa hàng này không những rẻ mà chất lượng còn tốt.
+f|＿买新的，不如修旧的。|*与其|不但|即使|Thà sửa đồ cũ còn hơn mua mới.
+t|Cô ấy không những thông minh mà còn chăm chỉ.|她不但聪明，而且很努力|她不但聪明，而且努力|她不但很聪明，而且很努力
+o|Khen một thứ có hai điểm tốt.|这本书不但有意思，而且很有用。|Quyển sách này không những thú vị mà còn hữu ích.
+# Ngay cả cũng: 连…都…|连 + phần nhấn + 都 / 也 + động từ|连
+e|Đưa ra trường hợp cực đoan để người nghe tự suy ra phần còn lại: 他连自己的名字都不会写 (đến tên mình cũng không biết viết).
+x|他连不会写自己的名字。|他连自己的名字都不会写。|Phần nhấn đứng giữa 连 và 都.
+s|他忙得连吃饭的时间都没有。|Anh ấy bận đến mức không có cả thời gian ăn cơm.
+s|这个字连老师也不认识。|Chữ này đến thầy giáo cũng không biết.
+f|他＿一句话都没说。|*连|把|对|Anh ấy không nói lấy một câu.
+t|Đến trẻ con cũng biết việc này.|连孩子都知道这件事|连小孩子都知道这件事|这件事连孩子都知道|连孩子也知道这件事
+o|Nhấn mạnh bạn bận hoặc mệt đến mức nào.|我忙得连水都没喝。|Tôi bận đến nỗi nước cũng chưa uống.
+# Mục đích và cách thức: 为了, 通过, 按照|为了 + mục đích，… / 通过 + cách|为了,通过,按照
+e|为了 nêu mục đích, 因为 nêu nguyên nhân. Người Việt hay lẫn vì "vì" dùng cho cả hai. 通过 là "thông qua", 按照 là "theo".
+x|为了下雨，比赛取消了。|因为下雨，比赛取消了。|Mưa là nguyên nhân, không phải mục đích.
+s|为了学好中文，他每天听新闻。|Để học tốt tiếng Trung, anh ấy nghe tin tức hằng ngày.
+s|我们通过调查了解了情况。|Chúng tôi hiểu tình hình thông qua điều tra.
+s|请按照要求填写表格。|Hãy điền bảng theo yêu cầu.
+f|＿保护环境，我们应该少开车。|*为了|因为|由于|Để bảo vệ môi trường, chúng ta nên bớt lái xe.
+t|Để tiết kiệm tiền, cô ấy tự nấu cơm.|为了省钱，她自己做饭|为了节约钱，她自己做饭
+o|Nói mục đích học tiếng Trung của bạn, dùng 为了.|为了研究经济历史，我学习中文。|Để nghiên cứu lịch sử kinh tế, tôi học tiếng Trung.
+# Đối với, về, xét về|对于 / 关于 / 在…方面|对,对于,关于,方面
+e|关于 giới thiệu chủ đề và đứng đầu câu hoặc trước danh từ: 关于这个问题，我想说两句. 对 (对于) nêu đối tượng chịu tác động hoặc thái độ: 运动对身体有好处.
+x|我关于历史很感兴趣。|我对历史很感兴趣。|感兴趣, 了解, 满意 đi với 对.
+s|我对经济历史很感兴趣。|Tôi rất hứng thú với lịch sử kinh tế.
+s|关于这个问题，大家有不同的看法。|Về vấn đề này, mọi người có cách nhìn khác nhau.
+s|他在管理方面很有经验。|Anh ấy rất có kinh nghiệm về quản lý.
+f|我＿这个结果很满意。|*对|关于|在|Tôi rất hài lòng với kết quả này.
+f|这是一本＿银行历史的书。|*关于|对于|对|Đây là quyển sách về lịch sử ngân hàng.
+t|Tôi rất hứng thú với văn hóa Trung Quốc.|我对中国文化很感兴趣|我对中国的文化很感兴趣|我对中国文化感兴趣
+o|Nói bạn quan tâm đến lĩnh vực nào.|我对银行的历史很感兴趣。|Tôi rất hứng thú với lịch sử ngân hàng.
+# Phần trăm, lần, tăng thêm hay tăng tới|增加了 / 增加到 / 是…的 N 倍|百分之,倍,增加
+e|增加了 là tăng thêm, 增加到 là tăng tới. Từ 100 lên 150: 增加了百分之五十, 增加到一百五十.
+e|是去年的两倍 là bằng 2 lần năm ngoái, tức tăng thêm 1 lần (增加了一倍). Đọc sai hai mẫu này là sai số liệu.
+x|从100到200，增加了两倍。|从100到200，增加了一倍。|Tăng thêm bằng đúng lượng cũ là tăng một 倍, thành hai 倍.
+s|今年的收入比去年增加了百分之十。|Thu nhập năm nay tăng 10% so với năm ngoái.
+s|学生人数增加到两千人。|Số học sinh tăng lên tới 2.000 người.
+s|这里的房租是那里的两倍。|Tiền thuê nhà ở đây gấp đôi ở kia.
+f|价格从十块涨到二十块，涨了＿。|*一倍|两倍|百分之二十|Giá từ 10 tệ lên 20 tệ, tăng gấp đôi (thêm một lần).
+f|人数从50增加＿80。|*到|了|过|Số người tăng từ 50 lên 80.
+t|Giá tăng năm phần trăm.|价格上涨了百分之五|价格涨了百分之五|价格增加了百分之五|价格提高了百分之五
+o|Mô tả một con số đã tăng hoặc giảm.|今年的价格比去年上涨了百分之三。|Giá năm nay tăng 3% so với năm ngoái.
+# Trừ phi, nếu không thì|除非…否则… / 要是…就…|除非,否则,要是
+e|除非 A，否则 B: chỉ khi có A mới khác đi, không thì B. 否则 là "nếu không thì". Trong lời nói hay dùng 要是 thay 如果.
+x|除非你来，否则我去。（bạn đến thì tôi mới đi）|除非你来，否则我不去。|Sau 否则 là điều xảy ra khi KHÔNG có điều kiện.
+s|除非你道歉，否则他不会原谅你。|Trừ phi bạn xin lỗi, nếu không anh ấy sẽ không tha thứ.
+s|快点儿走，否则会迟到。|Đi nhanh lên, nếu không sẽ muộn.
+f|带上雨伞，＿会被雨淋湿。|*否则|除非|即使|Mang ô đi, nếu không sẽ ướt mưa.
+t|Phải luyện tập hằng ngày, nếu không sẽ quên.|要每天练习，否则会忘记|必须每天练习，否则会忘记|应该每天练习，否则会忘记|要每天练习，否则会忘
+o|Cảnh báo ai đó, dùng 否则.|早点儿睡，否则明天会很累。|Ngủ sớm đi, nếu không mai sẽ rất mệt.
+# Bổ ngữ mức độ dài|Tính từ / động từ + 得 + cả câu|得
+e|Sau 得 có thể là cả một câu tả kết quả: 他高兴得跳了起来 (mừng đến nhảy cẫng lên). Dùng để tả sinh động khi kể chuyện.
+x|他很高兴得跳了起来。|他高兴得跳了起来。|Trước 得 không dùng 很.
+s|他高兴得跳了起来。|Anh ấy mừng đến nhảy cẫng lên.
+s|我累得不想说话。|Tôi mệt đến không muốn nói chuyện.
+f|他紧张＿说不出话来。|*得|的|地|Anh ấy căng thẳng đến không nói nên lời.
+t|Tôi bận đến quên ăn cơm.|我忙得忘了吃饭|我忙得忘记吃饭了|我忙得忘记了吃饭
+o|Tả một cảm xúc mạnh bằng cấu trúc này.|我感动得哭了。|Tôi cảm động đến phát khóc.
+# Ba chữ đọc là de: 的, 地, 得|的 + danh từ / 地 + động từ / động từ + 得|的,地,得
+e|的 đứng trước danh từ: 认真的学生. 地 đứng trước động từ, tả cách làm: 认真地学习. 得 đứng sau động từ, nhận xét: 学得很认真.
+x|他认真的学习中文。|他认真地学习中文。|Tả cách làm một hành động thì dùng 地.
+s|她是一个认真的学生。|Cô ấy là một học sinh chăm chú.
+s|他认真地写作业。|Anh ấy chăm chú làm bài tập.
+s|他写得很认真。|Anh ấy viết rất chăm chú.
+f|孩子们高兴＿唱歌。|*地|的|得|Bọn trẻ vui vẻ ca hát.
+f|她唱＿很好听。|*得|地|的|Cô ấy hát rất hay.
+t|Anh ấy chậm rãi đi về nhà.|他慢慢地走回家|他慢慢地走回家了|他慢慢地走回家去|他慢慢地回家
+o|Tả một người làm việc gì đó như thế nào, dùng 地.|老师耐心地回答我的问题。|Thầy kiên nhẫn trả lời câu hỏi của tôi.
+## 4
+# Nhân quả trong văn viết|由于…因此… / 导致 / 使得|由于,因此,导致,使
+e|由于……因此…… trang trọng hơn 因为……所以……. 导致 chỉ dẫn tới kết quả xấu. 使 (使得) trung tính, sau nó phải là người hoặc vật rồi đến thay đổi.
+x|努力学习导致他成绩提高。|努力学习使他的成绩提高了。|Kết quả tốt không dùng 导致.
+s|由于成本上升，因此企业提高了价格。|Do chi phí tăng nên doanh nghiệp đã nâng giá.
+s|过度投资导致产能过剩。|Đầu tư quá mức dẫn tới thừa công suất.
+s|新技术使生产效率大大提高。|Công nghệ mới khiến hiệu quả sản xuất tăng mạnh.
+f|长期干旱＿粮食减产。|*导致|因此|由于|Hạn hán kéo dài khiến sản lượng lương thực giảm.
+f|＿需求下降，工厂减少了生产。|*由于|导致|因此|Do nhu cầu giảm, nhà máy đã cắt sản xuất.
+t|Do nhu cầu tăng, giá đã tăng.|由于需求增加，价格上涨了|由于需求增加，因此价格上涨了|由于需求上升，价格上涨了|由于需求增加，价格上升了|由于需求增加，价格上涨
+o|Giải thích một thay đổi kinh tế bằng một câu nhân quả.|由于利率上升，买房的人减少了。|Do lãi suất tăng, người mua nhà giảm đi.
+# Nhượng bộ rồi phản bác|尽管…仍然… / 固然…但是…|尽管,固然,仍然
+e|尽管 nêu sự thật đã có rồi đi ngược lại nó: 尽管收入增加了，人们仍然不满意. Khác 不管 (dù thế nào). 固然 thừa nhận ý của người khác trước khi phản bác.
+x|尽管多贵，我都买。|不管多贵，我都买。|Có từ hỏi (多, 怎么) thì dùng 不管.
+s|尽管收入增加了，人们仍然感到压力很大。|Dù thu nhập đã tăng, người ta vẫn thấy áp lực lớn.
+s|价格固然重要，但是质量也不能忽视。|Giá cố nhiên quan trọng, nhưng chất lượng cũng không thể xem nhẹ.
+f|＿困难很多，他们仍然完成了任务。|*尽管|不管|只要|Dù khó khăn nhiều, họ vẫn hoàn thành nhiệm vụ.
+t|Dù giá đã giảm, người mua vẫn rất ít.|尽管价格下降了，买的人仍然很少|尽管价格下降了，但是买的人仍然很少|尽管价格下跌，买的人仍然很少|尽管价格降低了，买的人仍然很少|尽管价格下降了，购买的人仍然很少
+o|Thừa nhận một ý kiến trái với mình rồi phản bác.|增长固然重要，但是分配也很重要。|Tăng trưởng cố nhiên quan trọng, nhưng phân phối cũng rất quan trọng.
+# Theo nguồn nào|根据 / 据…统计 / 数据显示|根据,据,显示
+e|根据报告 là "theo báo cáo". 据统计 là "theo thống kê". Mẫu 数据显示，…… là "số liệu cho thấy". Không gộp hai mẫu: 根据数据显示 bị coi là câu lỗi vì thừa.
+x|根据调查显示，消费下降了。|调查显示，消费下降了。|根据 và 显示 dùng cùng nhau làm câu mất chủ ngữ. Chọn một.
+s|根据这份报告，去年出口增长了百分之六。|Theo báo cáo này, xuất khẩu năm ngoái tăng 6%.
+s|数据显示，年轻人的消费习惯正在改变。|Số liệu cho thấy thói quen tiêu dùng của người trẻ đang thay đổi.
+f|＿统计，城市人口超过了农村人口。|*据|显示|由|Theo thống kê, dân số thành thị đã vượt dân số nông thôn.
+t|Số liệu cho thấy xuất khẩu đã giảm.|数据显示，出口下降了|数据显示，出口减少了
+t|Theo báo cáo này, giá tăng ba phần trăm.|根据这份报告，价格上涨了百分之三|根据这个报告，价格上涨了百分之三|根据这份报告，物价上涨了百分之三
+o|Nêu một số liệu kèm nguồn.|据统计，去年的人口减少了。|Theo thống kê, dân số năm ngoái đã giảm.
+# Chữ của văn viết: 于, 以, 而, 其|位于 / 以…为… / 为…而… / 其|于,以,而,其
+e|于 thay 在, 从, 比: 成立于1949年 (thành lập vào năm 1949), 高于 (cao hơn). 以 A 为 B là "lấy A làm B". 其 là "của nó, của họ".
+x|公司于成立2005年。|公司成立于2005年。|于 đứng sau động từ, trước thời gian hoặc nơi chốn.
+s|这家银行成立于十九世纪。|Ngân hàng này thành lập vào thế kỷ 19.
+s|今年的增长率低于去年。|Tốc độ tăng năm nay thấp hơn năm ngoái.
+s|这个地区以农业为主。|Khu vực này lấy nông nghiệp làm chính.
+f|实际收入高＿预期。|*于|在|以|Thu nhập thực tế cao hơn dự kiến.
+f|这座城市＿旅游业为主。|*以|于|其|Thành phố này lấy du lịch làm chính.
+t|Công ty này thành lập năm 2010.|这家公司成立于二零一零年|这家公司成立于2010年|这家公司是2010年成立的|这家公司是二零一零年成立的
+o|Giới thiệu một thành phố bằng 位于 và 以……为主.|这座城市位于南部，以工业为主。|Thành phố này nằm ở phía nam, lấy công nghiệp làm chính.
+# Coi là, trở thành, do ai làm|把 A 视为 B / 被称为 / 由…组成|视为,称为,由
+e|被称为 là "được gọi là", 被认为是 là "được cho là" (chưa chắc đúng, nên hỏi ai cho là vậy). 由 nêu người đảm nhiệm hoặc thành phần: 由三部分组成.
+x|报告三部分由组成。|报告由三部分组成。|由 + thành phần đứng trước động từ.
+s|这条路被称为丝绸之路。|Con đường này được gọi là Con đường Tơ lụa.
+s|这篇文章由三部分组成。|Bài viết này gồm ba phần.
+s|人们把黄金视为安全的资产。|Người ta coi vàng là tài sản an toàn.
+f|会议＿经理主持。|*由|被|把|Cuộc họp do giám đốc chủ trì.
+t|Quyển sách này gồm năm phần.|这本书由五部分组成|这本书由五个部分组成
+o|Giới thiệu cấu trúc một thứ bằng 由……组成.|这个地区由六个国家组成。|Khu vực này gồm sáu nước.
+# Mặt này mặt kia, trước hết sau đó|一方面…另一方面… / 首先…其次…最后…|一方面,首先,其次
+e|Hai khung này dựng được cả một đoạn phân tích. 一方面……另一方面…… nêu hai mặt của cùng một vấn đề, không dùng cho hai việc không liên quan.
+x|一方面我喜欢茶，另一方面今天下雨。|城市化一方面提高了收入，另一方面带来了污染。|Hai vế phải nói về cùng một chủ đề.
+s|城市化一方面提高了收入，另一方面带来了污染。|Đô thị hóa một mặt nâng thu nhập, mặt khác mang lại ô nhiễm.
+s|首先要收集数据，其次要检查来源，最后才能得出结论。|Trước hết phải thu thập số liệu, tiếp đó kiểm tra nguồn, cuối cùng mới kết luận được.
+f|首先要确定问题，＿要收集资料。|*其次|另一方面|而且|Trước hết phải xác định câu hỏi, tiếp đó phải thu thập tài liệu.
+t|Thương mại một mặt tạo ra việc làm, mặt khác tăng cạnh tranh.|贸易一方面创造就业，另一方面增加竞争|贸易一方面创造了就业，另一方面增加了竞争|贸易一方面创造就业机会，另一方面增加竞争
+o|Nêu mặt lợi và mặt hại của một chính sách.|低利率一方面鼓励投资，另一方面可能推高房价。|Lãi suất thấp một mặt khuyến khích đầu tư, mặt khác có thể đẩy giá nhà lên.
+## 5
+# Mức độ chắc chắn|可能 / 往往 / 未必 / 必然|可能,往往,未必,必然
+e|Văn phân tích phải nói đúng độ chắc: 必然 (tất yếu), 往往 (thường, có quy luật), 可能 (có thể), 未必 (chưa chắc). Dùng 必然 mà không có bằng chứng là lỗi lập luận.
+e|往往 không dùng cho tương lai hay ý muốn; 常常 thì được.
+x|我希望往往去中国。|我希望常常去中国。|往往 chỉ nói quy luật đã quan sát được.
+s|价格上涨往往会减少需求。|Giá tăng thường làm giảm nhu cầu.
+s|收入增加未必使人更幸福。|Thu nhập tăng chưa chắc khiến người ta hạnh phúc hơn.
+f|便宜的东西＿质量差。（chưa chắc）|*未必|必然|往往|Đồ rẻ chưa chắc chất lượng kém.
+t|Thu nhập cao chưa chắc hạnh phúc.|收入高未必幸福|收入高的人未必幸福|收入高未必就幸福
+o|Phản bác một quan niệm phổ biến, dùng 未必.|出口多未必说明国家富裕。|Xuất khẩu nhiều chưa chắc cho thấy đất nước giàu.
+# Không phải mà là, không phải vì mà vì|不是…而是… / 与其说…不如说…|而是,与其说
+e|不是 A 而是 B bác bỏ A, khẳng định B. 与其说是 A，不如说是 B nhẹ hơn: B đúng hơn A. Đừng dùng mẫu này liên tục, bài sẽ gượng.
+x|问题不是钱，但是制度。|问题不是钱，而是制度。|不是 đi với 而是, không đi với 但是.
+s|问题不在于资源不足，而在于分配不合理。|Vấn đề không nằm ở thiếu nguồn lực mà ở phân phối không hợp lý.
+s|这与其说是经济问题，不如说是制度问题。|Đây đúng hơn là vấn đề thể chế chứ không phải vấn đề kinh tế.
+f|他不是不想来，＿没有时间。|*而是|但是|就是|Anh ấy không phải không muốn đến mà là không có thời gian.
+t|Vấn đề không phải là tiền mà là thời gian.|问题不是钱，而是时间|问题不在于钱，而在于时间
+o|Sửa lại một cách hiểu sai, dùng 不是……而是…….|通货膨胀不是一种东西变贵，而是很多东西都变贵。|Lạm phát không phải là một thứ đắt lên mà là nhiều thứ cùng đắt lên.
+# So với, tương quan, bất kể|与…相比 / 与…有关 / 随着…|相比,有关,随着
+e|与去年相比 là "so với năm ngoái". 与……有关 là "có liên quan đến" và chỉ nói tương quan; muốn nói nguyên nhân phải có bằng chứng rồi dùng 导致, 造成. 随着 + danh từ + động từ: "cùng với việc...".
+x|随着经济，生活改善了。|随着经济的发展，生活改善了。|Sau 随着 phải là một sự thay đổi, không chỉ là danh từ.
+s|与十年前相比，这里的变化很大。|So với mười năm trước, nơi này thay đổi rất nhiều.
+s|教育水平与收入有关，但不一定是唯一的原因。|Trình độ giáo dục có liên quan đến thu nhập, nhưng chưa chắc là nguyên nhân duy nhất.
+s|随着人口老龄化，劳动力逐渐减少。|Cùng với già hóa dân số, lực lượng lao động giảm dần.
+f|＿科技的发展，工作方式也改变了。|*随着|由于是|相比|Cùng với sự phát triển của khoa học công nghệ, cách làm việc cũng thay đổi.
+t|So với năm ngoái, giá đã giảm.|与去年相比，价格下降了|和去年相比，价格下降了|跟去年相比，价格下降了|与去年相比，价格降低了
+o|So sánh hiện tại với mười năm trước.|与十年前相比，人们的收入提高了。|So với mười năm trước, thu nhập của người dân đã tăng.
+# Trình bày ý người khác và ý mình|作者认为 / 指出 / 在我看来|认为,指出,看来
+e|指出 dùng khi nêu điều được coi là đúng, 认为 là ý kiến, 声称 là "tuyên bố rằng" và tỏ ý chưa tin. Chọn từ nào là đã đánh giá nguồn.
+e|Ý của mình: 在我看来, 我认为. Không trộn ý tác giả với ý mình trong cùng một câu.
+x|作者在我看来认为政策失败了。|作者认为政策失败了，在我看来，证据还不够。|Tách ý tác giả và ý mình.
+s|作者指出，两国的统计方法不同。|Tác giả chỉ ra cách thống kê của hai nước khác nhau.
+s|在我看来，这个结论缺乏证据。|Theo tôi, kết luận này thiếu bằng chứng.
+f|＿我看来，这种解释过于简单。|*在|对|从|Theo tôi, cách giải thích này quá đơn giản.
+t|Tác giả cho rằng thể chế rất quan trọng.|作者认为制度很重要|作者认为，制度非常重要|作者认为制度十分重要
+t|Theo tôi, bằng chứng chưa đủ.|在我看来，证据不足|在我看来，证据不够|在我看来，证据还不够|在我看来，证据还不足
+o|Tóm tắt một ý của người khác rồi nêu ý bạn.|作者认为教育最重要，但在我看来，制度同样重要。|Tác giả cho rằng giáo dục quan trọng nhất, nhưng theo tôi thể chế cũng quan trọng như vậy.
+# Rút gọn câu trong văn viết|该, 此, 即, 则, 尚, 均|该,此,即,则,均
+e|Báo cáo dùng nhiều chữ đơn: 该 = 这个 (该公司), 此 = 这, 即 = tức là, 均 = 都, 则 = thì/còn, 尚 = 还. Biết chừng mười chữ này là đọc báo cáo nhanh hơn hẳn.
+x|该的公司|该公司|该 đứng thẳng trước danh từ, không có 的 hay lượng từ.
+s|该公司去年的利润有所下降。|Lợi nhuận năm ngoái của công ty này có giảm.
+s|两项指标均高于去年。|Cả hai chỉ tiêu đều cao hơn năm ngoái.
+s|出口增长，进口则下降。|Xuất khẩu tăng, còn nhập khẩu thì giảm.
+f|三个地区的增长率＿超过百分之五。|*均|该|即|Tốc độ tăng của ba khu vực đều vượt 5%.
+f|城市收入上升，农村收入＿没有变化。|*则|均|该|Thu nhập thành thị tăng, còn thu nhập nông thôn không đổi.
+t|Hai chỉ tiêu đều đã giảm.|两项指标均下降|两项指标均下降了|两项指标均有所下降|两个指标都下降了|两项指标都下降了
+o|Viết một câu báo cáo có 该 hoặc 均.|该地区的出口和进口均有所增长。|Xuất khẩu và nhập khẩu của khu vực này đều tăng.

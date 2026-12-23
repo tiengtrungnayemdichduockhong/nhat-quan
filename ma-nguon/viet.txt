@@ -1,0 +1,81 @@
+# 1 0|Viết: giới thiệu gia đình|Đoạn văn đầu tiên, 4 câu
+!đề|写四句话，介绍你的家。|Viết bốn câu giới thiệu gia đình bạn.
+!ý|Nhà có mấy người: 我家有……口人
+!ý|Một người làm nghề gì: 在……工作
+!ý|Một câu có 也 hoặc 都
+!mẫu|我家有……口人。|Nhà tôi có ... người.
+!mẫu|我爸爸在……工作。|Bố tôi làm việc ở ...
+我家有四口人。|Nhà tôi có bốn người.
+我爸爸在银行工作，我妈妈是老师。|Bố tôi làm ở ngân hàng, mẹ tôi là giáo viên.
+我有一个妹妹，她是学生。|Tôi có một em gái, em là học sinh.
+我们都很忙，也很高兴。|Chúng tôi đều bận, và cũng rất vui.
+# 1 2|Viết: một ngày của tôi|Dùng giờ giấc và thứ tự
+!đề|写五句话，说说你的一天。|Viết năm câu kể một ngày của bạn.
+!ý|Có ít nhất ba mốc giờ, đặt trước động từ
+!ý|Một khoảng thời gian: 学习两个小时
+!ý|Đừng để giờ ở cuối câu
+!mẫu|我早上……点起床。|Buổi sáng tôi dậy lúc ... giờ.
+!mẫu|我每天学习……个小时。|Mỗi ngày tôi học ... tiếng.
+我早上七点起床。|Bảy giờ sáng tôi dậy.
+八点我坐车去公司。|Tám giờ tôi đi xe đến công ty.
+中午我和朋友一起吃饭。|Buổi trưa tôi ăn cơm cùng bạn.
+晚上我学习一个小时中文。|Buổi tối tôi học tiếng Trung một tiếng.
+我十一点睡觉。|Mười một giờ tôi đi ngủ.
+# 1 4|Viết: nhắn tin hẹn bạn|Mời, nêu giờ, nêu chỗ
+!đề|给朋友写一条短信，请他和你一起吃饭。|Viết một tin nhắn mời bạn đi ăn cùng.
+!ý|Hỏi bạn có rảnh không
+!ý|Nói rõ giờ và nơi gặp
+!ý|Kết bằng một câu có 吧 hoặc 吗
+!mẫu|你……有时间吗？|Bạn có rảnh ... không?
+!mẫu|我们……点在……见面吧。|Chúng ta gặp nhau lúc ... giờ ở ... nhé.
+你明天晚上有时间吗？|Tối mai bạn có rảnh không?
+我想请你吃饭。|Tôi muốn mời bạn đi ăn.
+学校旁边有一个饭店，菜很好吃，也不贵。|Cạnh trường có một quán ăn, món rất ngon mà cũng không đắt.
+我们六点在学校见面吧。|Sáu giờ chúng ta gặp nhau ở trường nhé.
+# 2 1|Viết: kể một chuyến đi|Dùng 先, 然后, 过
+!đề|写一次旅行，八十字左右。|Kể một chuyến đi, khoảng 80 chữ.
+!ý|Đi khi nào, với ai, bằng gì
+!ý|Kể theo thứ tự: 先……然后……
+!ý|Một nhận xét có 又……又…… hoặc 虽然……但是……
+!mẫu|去年夏天，我和……去了……。|Mùa hè năm ngoái tôi cùng ... đi ...
+!mẫu|虽然……，但是……。|Tuy ... nhưng ...
+去年夏天，我和朋友去了北京。|Mùa hè năm ngoái tôi cùng bạn đi Bắc Kinh.
+我们是坐飞机去的。|Chúng tôi đi bằng máy bay.
+第一天，我们先去看了一个很有名的地方，然后去吃北京菜。|Ngày đầu chúng tôi đi xem một nơi nổi tiếng trước, rồi đi ăn món Bắc Kinh.
+那里的菜又便宜又好吃。|Món ăn ở đó vừa rẻ vừa ngon.
+虽然走得很累，但是我玩儿得很高兴。|Tuy đi bộ rất mệt nhưng tôi chơi rất vui.
+# 2 3|Viết: nêu ý kiến|Nên đi xe buýt hay đi xe riêng?
+!đề|你觉得坐公共汽车好还是自己开车好？为什么？|Bạn thấy đi xe buýt tốt hơn hay tự lái xe tốt hơn? Vì sao?
+!ý|Nêu ý kiến ngay câu đầu
+!ý|Hai lý do
+!ý|Thừa nhận một điểm tốt của lựa chọn kia
+!mẫu|我觉得……比……好。|Tôi thấy ... tốt hơn ...
+!mẫu|第一，……；第二，……。|Thứ nhất ...; thứ hai ...
+我觉得坐公共汽车比自己开车好。|Tôi thấy đi xe buýt tốt hơn tự lái xe.
+第一，公共汽车很便宜；第二，坐车的时候可以看书。|Thứ nhất, xe buýt rất rẻ; thứ hai, lúc ngồi xe có thể đọc sách.
+自己开车虽然方便，但是要花很多钱。|Tự lái xe tuy tiện nhưng tốn nhiều tiền.
+所以，只要不着急，我就坐公共汽车。|Vì vậy, chỉ cần không vội là tôi đi xe buýt.
+# 3 1|Viết: so sánh hai nơi|100 đến 150 chữ, có con số
+!đề|比较两个你了解的城市，一百字以上。|So sánh hai thành phố bạn biết, từ 100 chữ.
+!ý|So sánh ít nhất ba mặt: giá cả, việc làm, cuộc sống
+!ý|Dùng 比, 没有, 跟……一样
+!ý|Con số nào không chắc thì viết 大概, không bịa
+!mẫu|在……方面，A比B……。|Về mặt ..., A ... hơn B.
+!mẫu|如果……，我会选择……。|Nếu ..., tôi sẽ chọn ...
+我想比较一个大城市和一个小城市。|Tôi muốn so sánh một thành phố lớn với một thành phố nhỏ.
+在工作方面，大城市的机会比小城市多，收入也比较高。|Về việc làm, thành phố lớn có nhiều cơ hội hơn, thu nhập cũng khá cao.
+但是大城市的房租很贵，路上也经常堵车。|Nhưng tiền thuê nhà ở thành phố lớn rất đắt, đường cũng thường tắc.
+小城市虽然没有大城市热闹，但是生活更轻松。|Thành phố nhỏ tuy không nhộn nhịp bằng nhưng cuộc sống thoải mái hơn.
+如果只考虑收入，我会选择大城市。|Nếu chỉ xét thu nhập, tôi sẽ chọn thành phố lớn.
+# 3 4|Viết: giải thích vì sao giá tăng|Đoạn văn kinh tế đầu tiên
+!đề|为什么有时候水果会突然变贵？写一段话说明原因。|Vì sao đôi khi hoa quả bỗng đắt lên? Viết một đoạn giải thích.
+!ý|Tách hai phía: cung (天气, 运输) và cầu (节日)
+!ý|Dùng 由于……因此…… hoặc 因为……所以……
+!ý|Câu cuối nói điều gì có thể làm giá giảm lại
+!mẫu|首先……，其次……。|Trước hết ..., tiếp đó ...
+!mẫu|由于……，因此……。|Do ... nên ...
+水果变贵，通常有两个原因。|Hoa quả đắt lên thường có hai nguyên nhân.
+首先，由于天气不好，水果的产量减少了，因此市场上卖的水果也少了。|Trước hết, do thời tiết xấu, sản lượng hoa quả giảm nên hàng bán trên thị trường cũng ít đi.
+其次，过节的时候，买水果的人比平时多。|Tiếp đó, dịp lễ tết người mua hoa quả nhiều hơn ngày thường.
+东西少了，想买的人多了，价格就会上涨。|Hàng ít đi, người muốn mua nhiều lên, giá sẽ tăng.
+等天气变好，产量增加以后，价格可能会慢慢下降。|Khi thời tiết tốt lên, sản lượng tăng, giá có thể từ từ giảm.

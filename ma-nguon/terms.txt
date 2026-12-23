@@ -1,0 +1,153 @@
+# 1|Nền tảng kinh tế học|经济学基础
+经济|kinh tế|中国经济发展很快。|Kinh tế Trung Quốc phát triển rất nhanh.
+市场|thị trường|市场决定价格。|Thị trường quyết định giá cả.
+价格|giá cả|价格越来越高。|Giá ngày càng cao.
+需求|nhu cầu, cầu|需求增加，价格就会上涨。|Cầu tăng thì giá sẽ tăng.
+供给|cung, nguồn cung|供给不足会带来短缺。|Cung không đủ sẽ gây ra thiếu hụt.
+成本|chi phí, giá thành|企业想降低成本。|Doanh nghiệp muốn hạ chi phí.
+利润|lợi nhuận|公司的利润增加了。|Lợi nhuận của công ty đã tăng.
+收入|thu nhập|农民的收入提高了。|Thu nhập của nông dân đã được nâng lên.
+消费|tiêu dùng|消费是经济增长的动力。|Tiêu dùng là động lực của tăng trưởng kinh tế.
+竞争|cạnh tranh|竞争可以提高效率。|Cạnh tranh có thể nâng cao hiệu quả.
+效率|hiệu quả, hiệu suất|怎样提高生产效率？|Làm sao nâng cao hiệu suất sản xuất?
+资源|tài nguyên, nguồn lực|资源是有限的。|Nguồn lực là có hạn.
+机会成本|chi phí cơ hội|上大学也有机会成本。|Học đại học cũng có chi phí cơ hội.
+边际效用|thỏa dụng biên, lợi ích cận biên|吃得越多，边际效用越低。|Càng ăn nhiều, thỏa dụng biên càng thấp.
+激励|khuyến khích, động lực khuyến khích|制度影响人们的激励。|Thể chế ảnh hưởng đến động lực của con người.
+# 2|Vĩ mô và tăng trưởng|宏观经济
+增长|tăng trưởng|去年经济增长了百分之五。|Năm ngoái kinh tế tăng trưởng 5%.
+国内生产总值|GDP, tổng sản phẩm quốc nội|国内生产总值不能说明一切。|GDP không nói lên tất cả.
+通货膨胀|lạm phát|通货膨胀让钱变得不值钱。|Lạm phát khiến tiền mất giá.
+通货紧缩|giảm phát|通货紧缩也会伤害经济。|Giảm phát cũng gây hại cho nền kinh tế.
+失业率|tỷ lệ thất nghiệp|年轻人的失业率比较高。|Tỷ lệ thất nghiệp của người trẻ khá cao.
+就业|việc làm|政府希望增加就业。|Chính phủ mong tăng việc làm.
+投资|đầu tư|外国公司在越南投资。|Công ty nước ngoài đầu tư ở Việt Nam.
+储蓄|tiết kiệm|东亚国家的储蓄率很高。|Tỷ lệ tiết kiệm ở các nước Đông Á rất cao.
+生产率|năng suất|长期增长要靠生产率。|Tăng trưởng dài hạn phải dựa vào năng suất.
+衰退|suy thoái|很多人担心经济衰退。|Nhiều người lo kinh tế suy thoái.
+复苏|phục hồi|经济正在慢慢复苏。|Kinh tế đang dần phục hồi.
+周期|chu kỳ|经济有自己的周期。|Kinh tế có chu kỳ của riêng nó.
+人均|bình quân đầu người|人均收入提高了一倍。|Thu nhập bình quân đầu người đã tăng gấp đôi.
+宏观|vĩ mô|他研究宏观经济。|Anh ấy nghiên cứu kinh tế vĩ mô.
+中等收入陷阱|bẫy thu nhập trung bình|不是所有国家都能走出中等收入陷阱。|Không phải nước nào cũng thoát được bẫy thu nhập trung bình.
+# 3|Tiền tệ và ngân hàng|货币与银行
+货币|tiền tệ|货币有三个主要作用。|Tiền tệ có ba chức năng chính.
+利率|lãi suất|央行提高了利率。|Ngân hàng trung ương đã tăng lãi suất.
+汇率|tỷ giá hối đoái|汇率每天都在变化。|Tỷ giá thay đổi mỗi ngày.
+贬值|mất giá, phá giá|货币贬值有利于出口。|Đồng tiền mất giá có lợi cho xuất khẩu.
+升值|lên giá, tăng giá trị|人民币升值了。|Đồng nhân dân tệ đã lên giá.
+央行|ngân hàng trung ương|央行决定不改变利率。|Ngân hàng trung ương quyết định giữ nguyên lãi suất.
+贷款|khoản vay, cho vay|小企业很难得到贷款。|Doanh nghiệp nhỏ rất khó vay được vốn.
+存款|tiền gửi|银行吸收存款，发放贷款。|Ngân hàng nhận tiền gửi và cho vay.
+信用|tín dụng, uy tín|没有信用，就没有金融。|Không có tín nhiệm thì không có tài chính.
+流动性|thanh khoản|市场缺乏流动性。|Thị trường thiếu thanh khoản.
+外汇储备|dự trữ ngoại hối|外汇储备可以稳定汇率。|Dự trữ ngoại hối có thể ổn định tỷ giá.
+货币政策|chính sách tiền tệ|货币政策影响每个家庭。|Chính sách tiền tệ ảnh hưởng đến mọi gia đình.
+纸币|tiền giấy|世界上最早的纸币出现在四川。|Tiền giấy sớm nhất thế giới xuất hiện ở Tứ Xuyên.
+量化宽松|nới lỏng định lượng|量化宽松增加了市场上的货币。|Nới lỏng định lượng làm tăng lượng tiền trên thị trường.
+# 4|Tài chính và khủng hoảng|金融与危机
+金融|tài chính|上海是重要的金融中心。|Thượng Hải là trung tâm tài chính quan trọng.
+股票|cổ phiếu|他买了很多股票。|Anh ấy đã mua rất nhiều cổ phiếu.
+债券|trái phiếu|政府发行了新的债券。|Chính phủ phát hành trái phiếu mới.
+泡沫|bong bóng|房地产泡沫终于破了。|Bong bóng bất động sản cuối cùng đã vỡ.
+危机|khủng hoảng|金融危机影响了全世界。|Khủng hoảng tài chính ảnh hưởng cả thế giới.
+债务|nợ|地方政府的债务很高。|Nợ của chính quyền địa phương rất cao.
+违约|vỡ nợ, vi phạm hợp đồng|这家公司可能会违约。|Công ty này có thể vỡ nợ.
+破产|phá sản|银行破产引起了恐慌。|Ngân hàng phá sản gây ra hoảng loạn.
+风险|rủi ro|投资总是有风险的。|Đầu tư luôn có rủi ro.
+杠杆|đòn bẩy|高杠杆意味着高风险。|Đòn bẩy cao nghĩa là rủi ro cao.
+监管|giám sát, quản lý|金融市场需要监管。|Thị trường tài chính cần được giám sát.
+资产|tài sản|房子是家庭最大的资产。|Nhà là tài sản lớn nhất của gia đình.
+投机|đầu cơ|投机让价格离开了价值。|Đầu cơ khiến giá rời xa giá trị.
+挤兑|rút tiền ồ ạt|谣言引发了银行挤兑。|Tin đồn gây ra làn sóng rút tiền ồ ạt.
+# 5|Thương mại quốc tế|国际贸易
+贸易|thương mại|两国的贸易越来越多。|Thương mại giữa hai nước ngày càng nhiều.
+出口|xuất khẩu|越南出口大量的咖啡。|Việt Nam xuất khẩu lượng lớn cà phê.
+进口|nhập khẩu|中国进口很多石油。|Trung Quốc nhập khẩu nhiều dầu mỏ.
+关税|thuế quan|提高关税会推高价格。|Tăng thuế quan sẽ đẩy giá lên.
+顺差|thặng dư (thương mại)|中国有很大的贸易顺差。|Trung Quốc có thặng dư thương mại rất lớn.
+逆差|thâm hụt (thương mại)|美国有长期的贸易逆差。|Mỹ có thâm hụt thương mại kéo dài.
+比较优势|lợi thế so sánh|每个国家都有自己的比较优势。|Mỗi quốc gia đều có lợi thế so sánh riêng.
+产业链|chuỗi ngành, chuỗi công nghiệp|产业链正在向东南亚转移。|Chuỗi công nghiệp đang dịch chuyển sang Đông Nam Á.
+供应链|chuỗi cung ứng|疫情影响了全球供应链。|Dịch bệnh ảnh hưởng chuỗi cung ứng toàn cầu.
+全球化|toàn cầu hóa|全球化有赢家，也有输家。|Toàn cầu hóa có người thắng, cũng có người thua.
+外资|vốn nước ngoài|外资带来了技术和管理经验。|Vốn nước ngoài mang đến công nghệ và kinh nghiệm quản lý.
+制造业|ngành chế tạo|制造业创造了很多工作机会。|Ngành chế tạo tạo ra nhiều việc làm.
+保护主义|chủ nghĩa bảo hộ|保护主义可能引发贸易战。|Chủ nghĩa bảo hộ có thể gây ra chiến tranh thương mại.
+世界贸易组织|Tổ chức Thương mại Thế giới|中国二〇〇一年加入世界贸易组织。|Trung Quốc gia nhập WTO năm 2001.
+# 6|Nhà nước và tài khóa|国家与财政
+政府|chính phủ, chính quyền|政府应该做什么？|Chính phủ nên làm gì?
+政策|chính sách|新政策明年开始实施。|Chính sách mới bắt đầu thực hiện từ năm sau.
+财政|tài chính công, tài khóa|财政收入主要来自税收。|Thu ngân sách chủ yếu đến từ thuế.
+税收|thuế, thu thuế|税收是国家的基础。|Thuế là nền tảng của nhà nước.
+预算|ngân sách, dự toán|今年的预算比较紧张。|Ngân sách năm nay khá eo hẹp.
+赤字|thâm hụt (ngân sách)|财政赤字不断扩大。|Thâm hụt ngân sách không ngừng nới rộng.
+补贴|trợ cấp|农业补贴引起了争论。|Trợ cấp nông nghiệp gây tranh cãi.
+公共物品|hàng hóa công|国防是一种公共物品。|Quốc phòng là một loại hàng hóa công.
+基础设施|cơ sở hạ tầng|基础设施建设需要大量资金。|Xây dựng hạ tầng cần lượng vốn lớn.
+国有企业|doanh nghiệp nhà nước|国有企业改革很复杂。|Cải cách doanh nghiệp nhà nước rất phức tạp.
+民营企业|doanh nghiệp tư nhân|民营企业提供了大部分就业。|Doanh nghiệp tư nhân cung cấp phần lớn việc làm.
+干预|can thiệp|政府干预不一定有效。|Chính phủ can thiệp chưa chắc đã hiệu quả.
+产业政策|chính sách công nghiệp|产业政策的效果很难衡量。|Hiệu quả của chính sách công nghiệp rất khó đo lường.
+土地财政|tài khóa dựa vào đất|土地财政推动了城市建设。|Tài khóa dựa vào đất đã thúc đẩy xây dựng đô thị.
+# 7|Thể chế và kinh tế chính trị|制度与政治经济学
+制度|thể chế, chế độ|好的制度可以减少不确定性。|Thể chế tốt có thể giảm bất định.
+权力|quyền lực|权力需要制约。|Quyền lực cần được kiềm chế.
+产权|quyền sở hữu tài sản|产权清楚，人们才愿意投资。|Quyền sở hữu rõ ràng thì người ta mới muốn đầu tư.
+利益集团|nhóm lợi ích|利益集团会阻碍改革。|Nhóm lợi ích có thể cản trở cải cách.
+寻租|trục lợi, tìm kiếm đặc lợi|垄断容易产生寻租。|Độc quyền dễ sinh ra trục lợi.
+垄断|độc quyền|这个行业被几家公司垄断。|Ngành này bị vài công ty độc quyền.
+腐败|tham nhũng|腐败增加了交易成本。|Tham nhũng làm tăng chi phí giao dịch.
+法治|pháp quyền|市场经济离不开法治。|Kinh tế thị trường không thể thiếu pháp quyền.
+交易成本|chi phí giao dịch|科斯提出了交易成本理论。|Coase đã đề ra lý thuyết chi phí giao dịch.
+国家能力|năng lực nhà nước|国家能力影响经济发展。|Năng lực nhà nước ảnh hưởng đến phát triển kinh tế.
+不平等|bất bình đẳng|收入不平等是一个老问题。|Bất bình đẳng thu nhập là vấn đề cũ.
+阶级|giai cấp|马克思用阶级来分析社会。|Marx dùng giai cấp để phân tích xã hội.
+资本主义|chủ nghĩa tư bản|资本主义有很多种形式。|Chủ nghĩa tư bản có nhiều hình thức.
+路径依赖|phụ thuộc lộ trình|制度的变化常常有路径依赖。|Biến đổi thể chế thường phụ thuộc lộ trình.
+# 8|Lịch sử kinh tế Trung Quốc|中国经济史
+历史|lịch sử|历史可以帮助我们理解今天。|Lịch sử giúp ta hiểu hôm nay.
+朝代|triều đại|宋朝是经济繁荣的朝代。|Nhà Tống là triều đại kinh tế phồn vinh.
+丝绸之路|Con đường Tơ lụa|丝绸之路连接了东方和西方。|Con đường Tơ lụa nối phương Đông với phương Tây.
+商人|thương nhân|古代商人的地位不高。|Địa vị thương nhân thời xưa không cao.
+科举|khoa cử|科举制度影响了一千多年。|Chế độ khoa cử có ảnh hưởng hơn một nghìn năm.
+农业|nông nghiệp|农业是古代经济的基础。|Nông nghiệp là nền tảng của kinh tế cổ đại.
+白银|bạc trắng|大量白银流入明朝。|Lượng lớn bạc trắng chảy vào nhà Minh.
+鸦片战争|Chiến tranh Nha phiến|鸦片战争改变了中国。|Chiến tranh Nha phiến đã thay đổi Trung Quốc.
+工业革命|Cách mạng Công nghiệp|工业革命从英国开始。|Cách mạng Công nghiệp bắt đầu từ nước Anh.
+殖民地|thuộc địa|越南曾经是法国的殖民地。|Việt Nam từng là thuộc địa của Pháp.
+计划经济|kinh tế kế hoạch|计划经济缺乏价格信号。|Kinh tế kế hoạch thiếu tín hiệu giá.
+改革开放|Cải cách mở cửa|改革开放开始于一九七八年。|Cải cách mở cửa bắt đầu từ năm 1978.
+经济特区|đặc khu kinh tế|深圳是第一批经济特区之一。|Thâm Quyến là một trong những đặc khu kinh tế đầu tiên.
+李约瑟难题|câu hỏi Needham|李约瑟难题到现在还没有统一的答案。|Câu hỏi Needham đến nay chưa có lời giải thống nhất.
+# 9|Dân số, đô thị, xã hội|人口与社会
+人口|dân số|越南有一亿人口。|Việt Nam có 100 triệu dân.
+老龄化|già hóa|人口老龄化是一个大问题。|Già hóa dân số là vấn đề lớn.
+城市化|đô thị hóa|城市化推动了经济增长。|Đô thị hóa thúc đẩy tăng trưởng kinh tế.
+户口|hộ khẩu|没有当地户口，孩子上学比较难。|Không có hộ khẩu địa phương, con đi học khá khó.
+农民工|lao động nhập cư từ nông thôn|农民工建设了大城市。|Lao động nông thôn đã xây nên các thành phố lớn.
+房地产|bất động sản|房地产影响很多行业。|Bất động sản ảnh hưởng nhiều ngành.
+贫困|nghèo khó|教育可以减少贫困。|Giáo dục có thể giảm nghèo.
+贫富差距|khoảng cách giàu nghèo|贫富差距越来越大。|Khoảng cách giàu nghèo ngày càng lớn.
+社会保障|an sinh xã hội|社会保障需要更多资金。|An sinh xã hội cần thêm nguồn vốn.
+人口红利|lợi tức dân số|人口红利不会永远存在。|Lợi tức dân số không tồn tại mãi mãi.
+劳动力|lực lượng lao động|劳动力成本正在上升。|Chi phí lao động đang tăng.
+教育|giáo dục|教育是一种长期投资。|Giáo dục là một khoản đầu tư dài hạn.
+内卷|nội quyển, cạnh tranh hao mòn|年轻人常常说自己很内卷。|Giới trẻ thường nói mình cạnh tranh đến kiệt sức.
+中产阶级|tầng lớp trung lưu|中产阶级的消费正在变化。|Tiêu dùng của tầng lớp trung lưu đang thay đổi.
+# 10|Đọc nghiên cứu và báo cáo|学术与报告
+数据|dữ liệu, số liệu|这些数据从哪里来？|Những số liệu này từ đâu ra?
+统计|thống kê|根据国家统计局的数据，物价上涨了。|Theo số liệu Cục Thống kê Quốc gia, giá cả đã tăng.
+同比|so với cùng kỳ năm trước|出口同比增长百分之八。|Xuất khẩu tăng 8% so với cùng kỳ.
+环比|so với kỳ liền trước|物价环比下降百分之零点一。|Giá giảm 0,1% so với tháng trước.
+假设|giả thuyết, giả định|这个假设需要检验。|Giả thuyết này cần được kiểm định.
+证据|bằng chứng|我们没有足够的证据。|Chúng ta không có đủ bằng chứng.
+因果关系|quan hệ nhân quả|相关不等于因果关系。|Tương quan không đồng nghĩa với nhân quả.
+实证研究|nghiên cứu thực nghiệm|实证研究支持这个观点。|Nghiên cứu thực nghiệm ủng hộ quan điểm này.
+模型|mô hình|所有模型都是对现实的简化。|Mọi mô hình đều là sự giản lược thực tế.
+变量|biến số|这个模型有三个变量。|Mô hình này có ba biến số.
+趋势|xu hướng|图表显示出明显的趋势。|Biểu đồ cho thấy xu hướng rõ rệt.
+观点|quan điểm|我不同意他的观点。|Tôi không đồng ý với quan điểm của anh ấy.
+论文|bài nghiên cứu, luận văn|我每周读一篇论文。|Mỗi tuần tôi đọc một bài nghiên cứu.
+文献|tài liệu tham khảo, văn hiến|文献综述是研究的第一步。|Tổng quan tài liệu là bước đầu của nghiên cứu.
+指标|chỉ tiêu, chỉ báo|哪个指标最重要？|Chỉ báo nào quan trọng nhất?
